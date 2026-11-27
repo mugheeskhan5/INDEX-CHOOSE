@@ -1,0 +1,5 @@
+tpch-dbgen/
+venv/
+data/
+__pycache__/
+*.pyc

@@ -1,0 +1,4752 @@
+{
+ "baseline_cost": 468387.39,
+ "baseline_per_query": {
+  "q1": 24044.41,
+  "q3": 27373.18,
+  "q4": 20642.58,
+  "q5": 20650.46,
+  "q6": 17943.24,
+  "q7": 21139.82,
+  "q8": 21266.11,
+  "q9": 23535.87,
+  "q10": 21739.56,
+  "q11": 6048.3,
+  "q12": 22043.4,
+  "q13": 8333.93,
+  "q14": 17004.24,
+  "q15": 16558.93,
+  "q16": 4508.97,
+  "q18": 114818.71,
+  "q19": 21080.33,
+  "q21": 53410.6,
+  "q22": 6244.75
+ },
+ "runs": [
+  {
+   "algorithm": "Drop",
+   "width": 1,
+   "setting": "k=2",
+   "indexes": [
+    "('lineitem', ('l_orderkey',))",
+    "('lineitem', ('l_partkey',))"
+   ],
+   "per_query_cost": {
+    "q1": 24044.41,
+    "q3": 20312.99,
+    "q4": 16032.48,
+    "q5": 12597.52,
+    "q6": 17943.24,
+    "q7": 9417.88,
+    "q8": 13848.88,
+    "q9": 11171.41,
+    "q10": 21739.56,
+    "q11": 6048.3,
+    "q12": 22043.4,
+    "q13": 8333.93,
+    "q14": 17004.24,
+    "q15": 16558.93,
+    "q16": 4508.97,
+    "q18": 71875.18,
+    "q19": 6995.7,
+    "q21": 20594.74,
+    "q22": 6244.75
+   },
+   "trace": [
+    {
+     "step": 1,
+     "removed": "('supplier', ('s_name',))",
+     "cost_after": 277356.07,
+     "remaining": 50
+    },
+    {
+     "step": 2,
+     "removed": "('nation', ('n_name',))",
+     "cost_after": 277305.48,
+     "remaining": 49
+    },
+    {
+     "step": 3,
+     "removed": "('customer', ('c_address',))",
+     "cost_after": 277305.48,
+     "remaining": 48
+    },
+    {
+     "step": 4,
+     "removed": "('customer', ('c_comment',))",
+     "cost_after": 277305.48,
+     "remaining": 47
+    },
+    {
+     "step": 5,
+     "removed": "('customer', ('c_name',))",
+     "cost_after": 277305.48,
+     "remaining": 46
+    },
+    {
+     "step": 6,
+     "removed": "('customer', ('c_phone',))",
+     "cost_after": 277305.48,
+     "remaining": 45
+    },
+    {
+     "step": 7,
+     "removed": "('lineitem', ('l_commitdate',))",
+     "cost_after": 277305.48,
+     "remaining": 44
+    },
+    {
+     "step": 8,
+     "removed": "('lineitem', ('l_discount',))",
+     "cost_after": 277305.48,
+     "remaining": 43
+    },
+    {
+     "step": 9,
+     "removed": "('lineitem', ('l_extendedprice',))",
+     "cost_after": 277305.48,
+     "remaining": 42
+    },
+    {
+     "step": 10,
+     "removed": "('lineitem', ('l_linestatus',))",
+     "cost_after": 277305.48,
+     "remaining": 41
+    },
+    {
+     "step": 11,
+     "removed": "('lineitem', ('l_quantity',))",
+     "cost_after": 277305.48,
+     "remaining": 40
+    },
+    {
+     "step": 12,
+     "removed": "('lineitem', ('l_returnflag',))",
+     "cost_after": 277305.48,
+     "remaining": 39
+    },
+    {
+     "step": 13,
+     "removed": "('lineitem', ('l_shipinstruct',))",
+     "cost_after": 277305.48,
+     "remaining": 38
+    },
+    {
+     "step": 14,
+     "removed": "('lineitem', ('l_shipmode',))",
+     "cost_after": 277305.48,
+     "remaining": 37
+    },
+    {
+     "step": 15,
+     "removed": "('lineitem', ('l_tax',))",
+     "cost_after": 277305.48,
+     "remaining": 36
+    },
+    {
+     "step": 16,
+     "removed": "('nation', ('n_regionkey',))",
+     "cost_after": 277305.48,
+     "remaining": 35
+    },
+    {
+     "step": 17,
+     "removed": "('orders', ('o_comment',))",
+     "cost_after": 277305.48,
+     "remaining": 34
+    },
+    {
+     "step": 18,
+     "removed": "('orders', ('o_orderpriority',))",
+     "cost_after": 277305.48,
+     "remaining": 33
+    },
+    {
+     "step": 19,
+     "removed": "('orders', ('o_orderstatus',))",
+     "cost_after": 277305.48,
+     "remaining": 32
+    },
+    {
+     "step": 20,
+     "removed": "('orders', ('o_shippriority',))",
+     "cost_after": 277305.48,
+     "remaining": 31
+    },
+    {
+     "step": 21,
+     "removed": "('orders', ('o_totalprice',))",
+     "cost_after": 277305.48,
+     "remaining": 30
+    },
+    {
+     "step": 22,
+     "removed": "('part', ('p_name',))",
+     "cost_after": 277305.48,
+     "remaining": 29
+    },
+    {
+     "step": 23,
+     "removed": "('part', ('p_partkey',))",
+     "cost_after": 277305.48,
+     "remaining": 28
+    },
+    {
+     "step": 24,
+     "removed": "('partsupp', ('ps_availqty',))",
+     "cost_after": 277305.48,
+     "remaining": 27
+    },
+    {
+     "step": 25,
+     "removed": "('partsupp', ('ps_partkey',))",
+     "cost_after": 277305.48,
+     "remaining": 26
+    },
+    {
+     "step": 26,
+     "removed": "('partsupp', ('ps_supplycost',))",
+     "cost_after": 277305.48,
+     "remaining": 25
+    },
+    {
+     "step": 27,
+     "removed": "('region', ('r_name',))",
+     "cost_after": 277305.48,
+     "remaining": 24
+    },
+    {
+     "step": 28,
+     "removed": "('region', ('r_regionkey',))",
+     "cost_after": 277305.48,
+     "remaining": 23
+    },
+    {
+     "step": 29,
+     "removed": "('supplier', ('s_address',))",
+     "cost_after": 277305.48,
+     "remaining": 22
+    },
+    {
+     "step": 30,
+     "removed": "('supplier', ('s_comment',))",
+     "cost_after": 277305.48,
+     "remaining": 21
+    },
+    {
+     "step": 31,
+     "removed": "('supplier', ('s_phone',))",
+     "cost_after": 277305.48,
+     "remaining": 20
+    },
+    {
+     "step": 32,
+     "removed": "('nation', ('n_nationkey',))",
+     "cost_after": 277310.75,
+     "remaining": 19
+    },
+    {
+     "step": 33,
+     "removed": "('supplier', ('s_nationkey',))",
+     "cost_after": 277334.56,
+     "remaining": 18
+    },
+    {
+     "step": 34,
+     "removed": "('part', ('p_container',))",
+     "cost_after": 277359.21,
+     "remaining": 17
+    },
+    {
+     "step": 35,
+     "removed": "('customer', ('c_mktsegment',))",
+     "cost_after": 277427.68,
+     "remaining": 16
+    },
+    {
+     "step": 36,
+     "removed": "('customer', ('c_custkey',))",
+     "cost_after": 277525.65,
+     "remaining": 15
+    },
+    {
+     "step": 37,
+     "removed": "('supplier', ('s_suppkey',))",
+     "cost_after": 277629.65,
+     "remaining": 14
+    },
+    {
+     "step": 38,
+     "removed": "('customer', ('c_acctbal',))",
+     "cost_after": 277782.57,
+     "remaining": 13
+    },
+    {
+     "step": 39,
+     "removed": "('part', ('p_size',))",
+     "cost_after": 278033.51,
+     "remaining": 12
+    },
+    {
+     "step": 40,
+     "removed": "('part', ('p_type',))",
+     "cost_after": 278398.05,
+     "remaining": 11
+    },
+    {
+     "step": 41,
+     "removed": "('customer', ('c_nationkey',))",
+     "cost_after": 278849.75,
+     "remaining": 10
+    },
+    {
+     "step": 42,
+     "removed": "('part', ('p_brand',))",
+     "cost_after": 279532.55,
+     "remaining": 9
+    },
+    {
+     "step": 43,
+     "removed": "('lineitem', ('l_receiptdate',))",
+     "cost_after": 282131.37,
+     "remaining": 8
+    },
+    {
+     "step": 44,
+     "removed": "('orders', ('o_orderdate',))",
+     "cost_after": 285001.98,
+     "remaining": 7
+    },
+    {
+     "step": 45,
+     "removed": "('partsupp', ('ps_suppkey',))",
+     "cost_after": 289949.34,
+     "remaining": 6
+    },
+    {
+     "step": 46,
+     "removed": "('orders', ('o_custkey',))",
+     "cost_after": 294960.35,
+     "remaining": 5
+    },
+    {
+     "step": 47,
+     "removed": "('orders', ('o_orderkey',))",
+     "cost_after": 303508.99,
+     "remaining": 4
+    },
+    {
+     "step": 48,
+     "removed": "('lineitem', ('l_shipdate',))",
+     "cost_after": 315204.81,
+     "remaining": 3
+    },
+    {
+     "step": 49,
+     "removed": "('lineitem', ('l_suppkey',))",
+     "cost_after": 327316.51,
+     "remaining": 2
+    }
+   ]
+  },
+  {
+   "algorithm": "Drop",
+   "width": 1,
+   "setting": "k=3",
+   "indexes": [
+    "('lineitem', ('l_orderkey',))",
+    "('lineitem', ('l_partkey',))",
+    "('lineitem', ('l_suppkey',))"
+   ],
+   "per_query_cost": {
+    "q1": 24044.41,
+    "q3": 20312.99,
+    "q4": 16032.48,
+    "q5": 12597.52,
+    "q6": 17943.24,
+    "q7": 9417.88,
+    "q8": 13848.88,
+    "q9": 11171.41,
+    "q10": 21739.56,
+    "q11": 6048.3,
+    "q12": 22043.4,
+    "q13": 8333.93,
+    "q14": 17004.24,
+    "q15": 16558.93,
+    "q16": 4508.97,
+    "q18": 71875.18,
+    "q19": 6995.7,
+    "q21": 8483.04,
+    "q22": 6244.75
+   },
+   "trace": [
+    {
+     "step": 1,
+     "removed": "('supplier', ('s_name',))",
+     "cost_after": 277356.07,
+     "remaining": 50
+    },
+    {
+     "step": 2,
+     "removed": "('nation', ('n_name',))",
+     "cost_after": 277305.48,
+     "remaining": 49
+    },
+    {
+     "step": 3,
+     "removed": "('customer', ('c_address',))",
+     "cost_after": 277305.48,
+     "remaining": 48
+    },
+    {
+     "step": 4,
+     "removed": "('customer', ('c_comment',))",
+     "cost_after": 277305.48,
+     "remaining": 47
+    },
+    {
+     "step": 5,
+     "removed": "('customer', ('c_name',))",
+     "cost_after": 277305.48,
+     "remaining": 46
+    },
+    {
+     "step": 6,
+     "removed": "('customer', ('c_phone',))",
+     "cost_after": 277305.48,
+     "remaining": 45
+    },
+    {
+     "step": 7,
+     "removed": "('lineitem', ('l_commitdate',))",
+     "cost_after": 277305.48,
+     "remaining": 44
+    },
+    {
+     "step": 8,
+     "removed": "('lineitem', ('l_discount',))",
+     "cost_after": 277305.48,
+     "remaining": 43
+    },
+    {
+     "step": 9,
+     "removed": "('lineitem', ('l_extendedprice',))",
+     "cost_after": 277305.48,
+     "remaining": 42
+    },
+    {
+     "step": 10,
+     "removed": "('lineitem', ('l_linestatus',))",
+     "cost_after": 277305.48,
+     "remaining": 41
+    },
+    {
+     "step": 11,
+     "removed": "('lineitem', ('l_quantity',))",
+     "cost_after": 277305.48,
+     "remaining": 40
+    },
+    {
+     "step": 12,
+     "removed": "('lineitem', ('l_returnflag',))",
+     "cost_after": 277305.48,
+     "remaining": 39
+    },
+    {
+     "step": 13,
+     "removed": "('lineitem', ('l_shipinstruct',))",
+     "cost_after": 277305.48,
+     "remaining": 38
+    },
+    {
+     "step": 14,
+     "removed": "('lineitem', ('l_shipmode',))",
+     "cost_after": 277305.48,
+     "remaining": 37
+    },
+    {
+     "step": 15,
+     "removed": "('lineitem', ('l_tax',))",
+     "cost_after": 277305.48,
+     "remaining": 36
+    },
+    {
+     "step": 16,
+     "removed": "('nation', ('n_regionkey',))",
+     "cost_after": 277305.48,
+     "remaining": 35
+    },
+    {
+     "step": 17,
+     "removed": "('orders', ('o_comment',))",
+     "cost_after": 277305.48,
+     "remaining": 34
+    },
+    {
+     "step": 18,
+     "removed": "('orders', ('o_orderpriority',))",
+     "cost_after": 277305.48,
+     "remaining": 33
+    },
+    {
+     "step": 19,
+     "removed": "('orders', ('o_orderstatus',))",
+     "cost_after": 277305.48,
+     "remaining": 32
+    },
+    {
+     "step": 20,
+     "removed": "('orders', ('o_shippriority',))",
+     "cost_after": 277305.48,
+     "remaining": 31
+    },
+    {
+     "step": 21,
+     "removed": "('orders', ('o_totalprice',))",
+     "cost_after": 277305.48,
+     "remaining": 30
+    },
+    {
+     "step": 22,
+     "removed": "('part', ('p_name',))",
+     "cost_after": 277305.48,
+     "remaining": 29
+    },
+    {
+     "step": 23,
+     "removed": "('part', ('p_partkey',))",
+     "cost_after": 277305.48,
+     "remaining": 28
+    },
+    {
+     "step": 24,
+     "removed": "('partsupp', ('ps_availqty',))",
+     "cost_after": 277305.48,
+     "remaining": 27
+    },
+    {
+     "step": 25,
+     "removed": "('partsupp', ('ps_partkey',))",
+     "cost_after": 277305.48,
+     "remaining": 26
+    },
+    {
+     "step": 26,
+     "removed": "('partsupp', ('ps_supplycost',))",
+     "cost_after": 277305.48,
+     "remaining": 25
+    },
+    {
+     "step": 27,
+     "removed": "('region', ('r_name',))",
+     "cost_after": 277305.48,
+     "remaining": 24
+    },
+    {
+     "step": 28,
+     "removed": "('region', ('r_regionkey',))",
+     "cost_after": 277305.48,
+     "remaining": 23
+    },
+    {
+     "step": 29,
+     "removed": "('supplier', ('s_address',))",
+     "cost_after": 277305.48,
+     "remaining": 22
+    },
+    {
+     "step": 30,
+     "removed": "('supplier', ('s_comment',))",
+     "cost_after": 277305.48,
+     "remaining": 21
+    },
+    {
+     "step": 31,
+     "removed": "('supplier', ('s_phone',))",
+     "cost_after": 277305.48,
+     "remaining": 20
+    },
+    {
+     "step": 32,
+     "removed": "('nation', ('n_nationkey',))",
+     "cost_after": 277310.75,
+     "remaining": 19
+    },
+    {
+     "step": 33,
+     "removed": "('supplier', ('s_nationkey',))",
+     "cost_after": 277334.56,
+     "remaining": 18
+    },
+    {
+     "step": 34,
+     "removed": "('part', ('p_container',))",
+     "cost_after": 277359.21,
+     "remaining": 17
+    },
+    {
+     "step": 35,
+     "removed": "('customer', ('c_mktsegment',))",
+     "cost_after": 277427.68,
+     "remaining": 16
+    },
+    {
+     "step": 36,
+     "removed": "('customer', ('c_custkey',))",
+     "cost_after": 277525.65,
+     "remaining": 15
+    },
+    {
+     "step": 37,
+     "removed": "('supplier', ('s_suppkey',))",
+     "cost_after": 277629.65,
+     "remaining": 14
+    },
+    {
+     "step": 38,
+     "removed": "('customer', ('c_acctbal',))",
+     "cost_after": 277782.57,
+     "remaining": 13
+    },
+    {
+     "step": 39,
+     "removed": "('part', ('p_size',))",
+     "cost_after": 278033.51,
+     "remaining": 12
+    },
+    {
+     "step": 40,
+     "removed": "('part', ('p_type',))",
+     "cost_after": 278398.05,
+     "remaining": 11
+    },
+    {
+     "step": 41,
+     "removed": "('customer', ('c_nationkey',))",
+     "cost_after": 278849.75,
+     "remaining": 10
+    },
+    {
+     "step": 42,
+     "removed": "('part', ('p_brand',))",
+     "cost_after": 279532.55,
+     "remaining": 9
+    },
+    {
+     "step": 43,
+     "removed": "('lineitem', ('l_receiptdate',))",
+     "cost_after": 282131.37,
+     "remaining": 8
+    },
+    {
+     "step": 44,
+     "removed": "('orders', ('o_orderdate',))",
+     "cost_after": 285001.98,
+     "remaining": 7
+    },
+    {
+     "step": 45,
+     "removed": "('partsupp', ('ps_suppkey',))",
+     "cost_after": 289949.34,
+     "remaining": 6
+    },
+    {
+     "step": 46,
+     "removed": "('orders', ('o_custkey',))",
+     "cost_after": 294960.35,
+     "remaining": 5
+    },
+    {
+     "step": 47,
+     "removed": "('orders', ('o_orderkey',))",
+     "cost_after": 303508.99,
+     "remaining": 4
+    },
+    {
+     "step": 48,
+     "removed": "('lineitem', ('l_shipdate',))",
+     "cost_after": 315204.81,
+     "remaining": 3
+    }
+   ]
+  },
+  {
+   "algorithm": "Drop",
+   "width": 1,
+   "setting": "k=5",
+   "indexes": [
+    "('lineitem', ('l_orderkey',))",
+    "('lineitem', ('l_partkey',))",
+    "('lineitem', ('l_shipdate',))",
+    "('lineitem', ('l_suppkey',))",
+    "('orders', ('o_orderkey',))"
+   ],
+   "per_query_cost": {
+    "q1": 24044.41,
+    "q3": 20312.99,
+    "q4": 16032.48,
+    "q5": 12597.52,
+    "q6": 15344.54,
+    "q7": 8095.22,
+    "q8": 13848.88,
+    "q9": 7315.5,
+    "q10": 21739.56,
+    "q11": 6048.3,
+    "q12": 22043.4,
+    "q13": 8333.93,
+    "q14": 11927.39,
+    "q15": 12538.66,
+    "q16": 4508.97,
+    "q18": 71875.18,
+    "q19": 6995.7,
+    "q21": 5112.97,
+    "q22": 6244.75
+   },
+   "trace": [
+    {
+     "step": 1,
+     "removed": "('supplier', ('s_name',))",
+     "cost_after": 277356.07,
+     "remaining": 50
+    },
+    {
+     "step": 2,
+     "removed": "('nation', ('n_name',))",
+     "cost_after": 277305.48,
+     "remaining": 49
+    },
+    {
+     "step": 3,
+     "removed": "('customer', ('c_address',))",
+     "cost_after": 277305.48,
+     "remaining": 48
+    },
+    {
+     "step": 4,
+     "removed": "('customer', ('c_comment',))",
+     "cost_after": 277305.48,
+     "remaining": 47
+    },
+    {
+     "step": 5,
+     "removed": "('customer', ('c_name',))",
+     "cost_after": 277305.48,
+     "remaining": 46
+    },
+    {
+     "step": 6,
+     "removed": "('customer', ('c_phone',))",
+     "cost_after": 277305.48,
+     "remaining": 45
+    },
+    {
+     "step": 7,
+     "removed": "('lineitem', ('l_commitdate',))",
+     "cost_after": 277305.48,
+     "remaining": 44
+    },
+    {
+     "step": 8,
+     "removed": "('lineitem', ('l_discount',))",
+     "cost_after": 277305.48,
+     "remaining": 43
+    },
+    {
+     "step": 9,
+     "removed": "('lineitem', ('l_extendedprice',))",
+     "cost_after": 277305.48,
+     "remaining": 42
+    },
+    {
+     "step": 10,
+     "removed": "('lineitem', ('l_linestatus',))",
+     "cost_after": 277305.48,
+     "remaining": 41
+    },
+    {
+     "step": 11,
+     "removed": "('lineitem', ('l_quantity',))",
+     "cost_after": 277305.48,
+     "remaining": 40
+    },
+    {
+     "step": 12,
+     "removed": "('lineitem', ('l_returnflag',))",
+     "cost_after": 277305.48,
+     "remaining": 39
+    },
+    {
+     "step": 13,
+     "removed": "('lineitem', ('l_shipinstruct',))",
+     "cost_after": 277305.48,
+     "remaining": 38
+    },
+    {
+     "step": 14,
+     "removed": "('lineitem', ('l_shipmode',))",
+     "cost_after": 277305.48,
+     "remaining": 37
+    },
+    {
+     "step": 15,
+     "removed": "('lineitem', ('l_tax',))",
+     "cost_after": 277305.48,
+     "remaining": 36
+    },
+    {
+     "step": 16,
+     "removed": "('nation', ('n_regionkey',))",
+     "cost_after": 277305.48,
+     "remaining": 35
+    },
+    {
+     "step": 17,
+     "removed": "('orders', ('o_comment',))",
+     "cost_after": 277305.48,
+     "remaining": 34
+    },
+    {
+     "step": 18,
+     "removed": "('orders', ('o_orderpriority',))",
+     "cost_after": 277305.48,
+     "remaining": 33
+    },
+    {
+     "step": 19,
+     "removed": "('orders', ('o_orderstatus',))",
+     "cost_after": 277305.48,
+     "remaining": 32
+    },
+    {
+     "step": 20,
+     "removed": "('orders', ('o_shippriority',))",
+     "cost_after": 277305.48,
+     "remaining": 31
+    },
+    {
+     "step": 21,
+     "removed": "('orders', ('o_totalprice',))",
+     "cost_after": 277305.48,
+     "remaining": 30
+    },
+    {
+     "step": 22,
+     "removed": "('part', ('p_name',))",
+     "cost_after": 277305.48,
+     "remaining": 29
+    },
+    {
+     "step": 23,
+     "removed": "('part', ('p_partkey',))",
+     "cost_after": 277305.48,
+     "remaining": 28
+    },
+    {
+     "step": 24,
+     "removed": "('partsupp', ('ps_availqty',))",
+     "cost_after": 277305.48,
+     "remaining": 27
+    },
+    {
+     "step": 25,
+     "removed": "('partsupp', ('ps_partkey',))",
+     "cost_after": 277305.48,
+     "remaining": 26
+    },
+    {
+     "step": 26,
+     "removed": "('partsupp', ('ps_supplycost',))",
+     "cost_after": 277305.48,
+     "remaining": 25
+    },
+    {
+     "step": 27,
+     "removed": "('region', ('r_name',))",
+     "cost_after": 277305.48,
+     "remaining": 24
+    },
+    {
+     "step": 28,
+     "removed": "('region', ('r_regionkey',))",
+     "cost_after": 277305.48,
+     "remaining": 23
+    },
+    {
+     "step": 29,
+     "removed": "('supplier', ('s_address',))",
+     "cost_after": 277305.48,
+     "remaining": 22
+    },
+    {
+     "step": 30,
+     "removed": "('supplier', ('s_comment',))",
+     "cost_after": 277305.48,
+     "remaining": 21
+    },
+    {
+     "step": 31,
+     "removed": "('supplier', ('s_phone',))",
+     "cost_after": 277305.48,
+     "remaining": 20
+    },
+    {
+     "step": 32,
+     "removed": "('nation', ('n_nationkey',))",
+     "cost_after": 277310.75,
+     "remaining": 19
+    },
+    {
+     "step": 33,
+     "removed": "('supplier', ('s_nationkey',))",
+     "cost_after": 277334.56,
+     "remaining": 18
+    },
+    {
+     "step": 34,
+     "removed": "('part', ('p_container',))",
+     "cost_after": 277359.21,
+     "remaining": 17
+    },
+    {
+     "step": 35,
+     "removed": "('customer', ('c_mktsegment',))",
+     "cost_after": 277427.68,
+     "remaining": 16
+    },
+    {
+     "step": 36,
+     "removed": "('customer', ('c_custkey',))",
+     "cost_after": 277525.65,
+     "remaining": 15
+    },
+    {
+     "step": 37,
+     "removed": "('supplier', ('s_suppkey',))",
+     "cost_after": 277629.65,
+     "remaining": 14
+    },
+    {
+     "step": 38,
+     "removed": "('customer', ('c_acctbal',))",
+     "cost_after": 277782.57,
+     "remaining": 13
+    },
+    {
+     "step": 39,
+     "removed": "('part', ('p_size',))",
+     "cost_after": 278033.51,
+     "remaining": 12
+    },
+    {
+     "step": 40,
+     "removed": "('part', ('p_type',))",
+     "cost_after": 278398.05,
+     "remaining": 11
+    },
+    {
+     "step": 41,
+     "removed": "('customer', ('c_nationkey',))",
+     "cost_after": 278849.75,
+     "remaining": 10
+    },
+    {
+     "step": 42,
+     "removed": "('part', ('p_brand',))",
+     "cost_after": 279532.55,
+     "remaining": 9
+    },
+    {
+     "step": 43,
+     "removed": "('lineitem', ('l_receiptdate',))",
+     "cost_after": 282131.37,
+     "remaining": 8
+    },
+    {
+     "step": 44,
+     "removed": "('orders', ('o_orderdate',))",
+     "cost_after": 285001.98,
+     "remaining": 7
+    },
+    {
+     "step": 45,
+     "removed": "('partsupp', ('ps_suppkey',))",
+     "cost_after": 289949.34,
+     "remaining": 6
+    },
+    {
+     "step": 46,
+     "removed": "('orders', ('o_custkey',))",
+     "cost_after": 294960.35,
+     "remaining": 5
+    }
+   ]
+  },
+  {
+   "algorithm": "Drop",
+   "width": 1,
+   "setting": "k=8",
+   "indexes": [
+    "('lineitem', ('l_orderkey',))",
+    "('lineitem', ('l_partkey',))",
+    "('lineitem', ('l_shipdate',))",
+    "('lineitem', ('l_suppkey',))",
+    "('orders', ('o_custkey',))",
+    "('orders', ('o_orderdate',))",
+    "('orders', ('o_orderkey',))",
+    "('partsupp', ('ps_suppkey',))"
+   ],
+   "per_query_cost": {
+    "q1": 24044.41,
+    "q3": 20312.99,
+    "q4": 14886.57,
+    "q5": 12017.47,
+    "q6": 15344.54,
+    "q7": 7729.54,
+    "q8": 13848.88,
+    "q9": 7315.5,
+    "q10": 20594.91,
+    "q11": 1100.94,
+    "q12": 22043.4,
+    "q13": 8333.93,
+    "q14": 11927.39,
+    "q15": 12538.66,
+    "q16": 4508.97,
+    "q18": 71875.18,
+    "q19": 6995.7,
+    "q21": 5112.97,
+    "q22": 1599.42
+   },
+   "trace": [
+    {
+     "step": 1,
+     "removed": "('supplier', ('s_name',))",
+     "cost_after": 277356.07,
+     "remaining": 50
+    },
+    {
+     "step": 2,
+     "removed": "('nation', ('n_name',))",
+     "cost_after": 277305.48,
+     "remaining": 49
+    },
+    {
+     "step": 3,
+     "removed": "('customer', ('c_address',))",
+     "cost_after": 277305.48,
+     "remaining": 48
+    },
+    {
+     "step": 4,
+     "removed": "('customer', ('c_comment',))",
+     "cost_after": 277305.48,
+     "remaining": 47
+    },
+    {
+     "step": 5,
+     "removed": "('customer', ('c_name',))",
+     "cost_after": 277305.48,
+     "remaining": 46
+    },
+    {
+     "step": 6,
+     "removed": "('customer', ('c_phone',))",
+     "cost_after": 277305.48,
+     "remaining": 45
+    },
+    {
+     "step": 7,
+     "removed": "('lineitem', ('l_commitdate',))",
+     "cost_after": 277305.48,
+     "remaining": 44
+    },
+    {
+     "step": 8,
+     "removed": "('lineitem', ('l_discount',))",
+     "cost_after": 277305.48,
+     "remaining": 43
+    },
+    {
+     "step": 9,
+     "removed": "('lineitem', ('l_extendedprice',))",
+     "cost_after": 277305.48,
+     "remaining": 42
+    },
+    {
+     "step": 10,
+     "removed": "('lineitem', ('l_linestatus',))",
+     "cost_after": 277305.48,
+     "remaining": 41
+    },
+    {
+     "step": 11,
+     "removed": "('lineitem', ('l_quantity',))",
+     "cost_after": 277305.48,
+     "remaining": 40
+    },
+    {
+     "step": 12,
+     "removed": "('lineitem', ('l_returnflag',))",
+     "cost_after": 277305.48,
+     "remaining": 39
+    },
+    {
+     "step": 13,
+     "removed": "('lineitem', ('l_shipinstruct',))",
+     "cost_after": 277305.48,
+     "remaining": 38
+    },
+    {
+     "step": 14,
+     "removed": "('lineitem', ('l_shipmode',))",
+     "cost_after": 277305.48,
+     "remaining": 37
+    },
+    {
+     "step": 15,
+     "removed": "('lineitem', ('l_tax',))",
+     "cost_after": 277305.48,
+     "remaining": 36
+    },
+    {
+     "step": 16,
+     "removed": "('nation', ('n_regionkey',))",
+     "cost_after": 277305.48,
+     "remaining": 35
+    },
+    {
+     "step": 17,
+     "removed": "('orders', ('o_comment',))",
+     "cost_after": 277305.48,
+     "remaining": 34
+    },
+    {
+     "step": 18,
+     "removed": "('orders', ('o_orderpriority',))",
+     "cost_after": 277305.48,
+     "remaining": 33
+    },
+    {
+     "step": 19,
+     "removed": "('orders', ('o_orderstatus',))",
+     "cost_after": 277305.48,
+     "remaining": 32
+    },
+    {
+     "step": 20,
+     "removed": "('orders', ('o_shippriority',))",
+     "cost_after": 277305.48,
+     "remaining": 31
+    },
+    {
+     "step": 21,
+     "removed": "('orders', ('o_totalprice',))",
+     "cost_after": 277305.48,
+     "remaining": 30
+    },
+    {
+     "step": 22,
+     "removed": "('part', ('p_name',))",
+     "cost_after": 277305.48,
+     "remaining": 29
+    },
+    {
+     "step": 23,
+     "removed": "('part', ('p_partkey',))",
+     "cost_after": 277305.48,
+     "remaining": 28
+    },
+    {
+     "step": 24,
+     "removed": "('partsupp', ('ps_availqty',))",
+     "cost_after": 277305.48,
+     "remaining": 27
+    },
+    {
+     "step": 25,
+     "removed": "('partsupp', ('ps_partkey',))",
+     "cost_after": 277305.48,
+     "remaining": 26
+    },
+    {
+     "step": 26,
+     "removed": "('partsupp', ('ps_supplycost',))",
+     "cost_after": 277305.48,
+     "remaining": 25
+    },
+    {
+     "step": 27,
+     "removed": "('region', ('r_name',))",
+     "cost_after": 277305.48,
+     "remaining": 24
+    },
+    {
+     "step": 28,
+     "removed": "('region', ('r_regionkey',))",
+     "cost_after": 277305.48,
+     "remaining": 23
+    },
+    {
+     "step": 29,
+     "removed": "('supplier', ('s_address',))",
+     "cost_after": 277305.48,
+     "remaining": 22
+    },
+    {
+     "step": 30,
+     "removed": "('supplier', ('s_comment',))",
+     "cost_after": 277305.48,
+     "remaining": 21
+    },
+    {
+     "step": 31,
+     "removed": "('supplier', ('s_phone',))",
+     "cost_after": 277305.48,
+     "remaining": 20
+    },
+    {
+     "step": 32,
+     "removed": "('nation', ('n_nationkey',))",
+     "cost_after": 277310.75,
+     "remaining": 19
+    },
+    {
+     "step": 33,
+     "removed": "('supplier', ('s_nationkey',))",
+     "cost_after": 277334.56,
+     "remaining": 18
+    },
+    {
+     "step": 34,
+     "removed": "('part', ('p_container',))",
+     "cost_after": 277359.21,
+     "remaining": 17
+    },
+    {
+     "step": 35,
+     "removed": "('customer', ('c_mktsegment',))",
+     "cost_after": 277427.68,
+     "remaining": 16
+    },
+    {
+     "step": 36,
+     "removed": "('customer', ('c_custkey',))",
+     "cost_after": 277525.65,
+     "remaining": 15
+    },
+    {
+     "step": 37,
+     "removed": "('supplier', ('s_suppkey',))",
+     "cost_after": 277629.65,
+     "remaining": 14
+    },
+    {
+     "step": 38,
+     "removed": "('customer', ('c_acctbal',))",
+     "cost_after": 277782.57,
+     "remaining": 13
+    },
+    {
+     "step": 39,
+     "removed": "('part', ('p_size',))",
+     "cost_after": 278033.51,
+     "remaining": 12
+    },
+    {
+     "step": 40,
+     "removed": "('part', ('p_type',))",
+     "cost_after": 278398.05,
+     "remaining": 11
+    },
+    {
+     "step": 41,
+     "removed": "('customer', ('c_nationkey',))",
+     "cost_after": 278849.75,
+     "remaining": 10
+    },
+    {
+     "step": 42,
+     "removed": "('part', ('p_brand',))",
+     "cost_after": 279532.55,
+     "remaining": 9
+    },
+    {
+     "step": 43,
+     "removed": "('lineitem', ('l_receiptdate',))",
+     "cost_after": 282131.37,
+     "remaining": 8
+    }
+   ]
+  },
+  {
+   "algorithm": "Drop",
+   "width": 1,
+   "setting": "k=12",
+   "indexes": [
+    "('customer', ('c_nationkey',))",
+    "('lineitem', ('l_orderkey',))",
+    "('lineitem', ('l_partkey',))",
+    "('lineitem', ('l_receiptdate',))",
+    "('lineitem', ('l_shipdate',))",
+    "('lineitem', ('l_suppkey',))",
+    "('orders', ('o_custkey',))",
+    "('orders', ('o_orderdate',))",
+    "('orders', ('o_orderkey',))",
+    "('part', ('p_brand',))",
+    "('part', ('p_type',))",
+    "('partsupp', ('ps_suppkey',))"
+   ],
+   "per_query_cost": {
+    "q1": 24044.41,
+    "q3": 20312.99,
+    "q4": 14886.57,
+    "q5": 11791.62,
+    "q6": 15344.54,
+    "q7": 7729.54,
+    "q8": 13258.49,
+    "q9": 7315.5,
+    "q10": 20594.91,
+    "q11": 1100.94,
+    "q12": 19444.58,
+    "q13": 8333.93,
+    "q14": 11927.39,
+    "q15": 12538.66,
+    "q16": 4508.97,
+    "q18": 71875.18,
+    "q19": 6312.9,
+    "q21": 5112.97,
+    "q22": 1599.42
+   },
+   "trace": [
+    {
+     "step": 1,
+     "removed": "('supplier', ('s_name',))",
+     "cost_after": 277356.07,
+     "remaining": 50
+    },
+    {
+     "step": 2,
+     "removed": "('nation', ('n_name',))",
+     "cost_after": 277305.48,
+     "remaining": 49
+    },
+    {
+     "step": 3,
+     "removed": "('customer', ('c_address',))",
+     "cost_after": 277305.48,
+     "remaining": 48
+    },
+    {
+     "step": 4,
+     "removed": "('customer', ('c_comment',))",
+     "cost_after": 277305.48,
+     "remaining": 47
+    },
+    {
+     "step": 5,
+     "removed": "('customer', ('c_name',))",
+     "cost_after": 277305.48,
+     "remaining": 46
+    },
+    {
+     "step": 6,
+     "removed": "('customer', ('c_phone',))",
+     "cost_after": 277305.48,
+     "remaining": 45
+    },
+    {
+     "step": 7,
+     "removed": "('lineitem', ('l_commitdate',))",
+     "cost_after": 277305.48,
+     "remaining": 44
+    },
+    {
+     "step": 8,
+     "removed": "('lineitem', ('l_discount',))",
+     "cost_after": 277305.48,
+     "remaining": 43
+    },
+    {
+     "step": 9,
+     "removed": "('lineitem', ('l_extendedprice',))",
+     "cost_after": 277305.48,
+     "remaining": 42
+    },
+    {
+     "step": 10,
+     "removed": "('lineitem', ('l_linestatus',))",
+     "cost_after": 277305.48,
+     "remaining": 41
+    },
+    {
+     "step": 11,
+     "removed": "('lineitem', ('l_quantity',))",
+     "cost_after": 277305.48,
+     "remaining": 40
+    },
+    {
+     "step": 12,
+     "removed": "('lineitem', ('l_returnflag',))",
+     "cost_after": 277305.48,
+     "remaining": 39
+    },
+    {
+     "step": 13,
+     "removed": "('lineitem', ('l_shipinstruct',))",
+     "cost_after": 277305.48,
+     "remaining": 38
+    },
+    {
+     "step": 14,
+     "removed": "('lineitem', ('l_shipmode',))",
+     "cost_after": 277305.48,
+     "remaining": 37
+    },
+    {
+     "step": 15,
+     "removed": "('lineitem', ('l_tax',))",
+     "cost_after": 277305.48,
+     "remaining": 36
+    },
+    {
+     "step": 16,
+     "removed": "('nation', ('n_regionkey',))",
+     "cost_after": 277305.48,
+     "remaining": 35
+    },
+    {
+     "step": 17,
+     "removed": "('orders', ('o_comment',))",
+     "cost_after": 277305.48,
+     "remaining": 34
+    },
+    {
+     "step": 18,
+     "removed": "('orders', ('o_orderpriority',))",
+     "cost_after": 277305.48,
+     "remaining": 33
+    },
+    {
+     "step": 19,
+     "removed": "('orders', ('o_orderstatus',))",
+     "cost_after": 277305.48,
+     "remaining": 32
+    },
+    {
+     "step": 20,
+     "removed": "('orders', ('o_shippriority',))",
+     "cost_after": 277305.48,
+     "remaining": 31
+    },
+    {
+     "step": 21,
+     "removed": "('orders', ('o_totalprice',))",
+     "cost_after": 277305.48,
+     "remaining": 30
+    },
+    {
+     "step": 22,
+     "removed": "('part', ('p_name',))",
+     "cost_after": 277305.48,
+     "remaining": 29
+    },
+    {
+     "step": 23,
+     "removed": "('part', ('p_partkey',))",
+     "cost_after": 277305.48,
+     "remaining": 28
+    },
+    {
+     "step": 24,
+     "removed": "('partsupp', ('ps_availqty',))",
+     "cost_after": 277305.48,
+     "remaining": 27
+    },
+    {
+     "step": 25,
+     "removed": "('partsupp', ('ps_partkey',))",
+     "cost_after": 277305.48,
+     "remaining": 26
+    },
+    {
+     "step": 26,
+     "removed": "('partsupp', ('ps_supplycost',))",
+     "cost_after": 277305.48,
+     "remaining": 25
+    },
+    {
+     "step": 27,
+     "removed": "('region', ('r_name',))",
+     "cost_after": 277305.48,
+     "remaining": 24
+    },
+    {
+     "step": 28,
+     "removed": "('region', ('r_regionkey',))",
+     "cost_after": 277305.48,
+     "remaining": 23
+    },
+    {
+     "step": 29,
+     "removed": "('supplier', ('s_address',))",
+     "cost_after": 277305.48,
+     "remaining": 22
+    },
+    {
+     "step": 30,
+     "removed": "('supplier', ('s_comment',))",
+     "cost_after": 277305.48,
+     "remaining": 21
+    },
+    {
+     "step": 31,
+     "removed": "('supplier', ('s_phone',))",
+     "cost_after": 277305.48,
+     "remaining": 20
+    },
+    {
+     "step": 32,
+     "removed": "('nation', ('n_nationkey',))",
+     "cost_after": 277310.75,
+     "remaining": 19
+    },
+    {
+     "step": 33,
+     "removed": "('supplier', ('s_nationkey',))",
+     "cost_after": 277334.56,
+     "remaining": 18
+    },
+    {
+     "step": 34,
+     "removed": "('part', ('p_container',))",
+     "cost_after": 277359.21,
+     "remaining": 17
+    },
+    {
+     "step": 35,
+     "removed": "('customer', ('c_mktsegment',))",
+     "cost_after": 277427.68,
+     "remaining": 16
+    },
+    {
+     "step": 36,
+     "removed": "('customer', ('c_custkey',))",
+     "cost_after": 277525.65,
+     "remaining": 15
+    },
+    {
+     "step": 37,
+     "removed": "('supplier', ('s_suppkey',))",
+     "cost_after": 277629.65,
+     "remaining": 14
+    },
+    {
+     "step": 38,
+     "removed": "('customer', ('c_acctbal',))",
+     "cost_after": 277782.57,
+     "remaining": 13
+    },
+    {
+     "step": 39,
+     "removed": "('part', ('p_size',))",
+     "cost_after": 278033.51,
+     "remaining": 12
+    }
+   ]
+  },
+  {
+   "algorithm": "Extend",
+   "width": 1,
+   "setting": "10MB",
+   "indexes": [
+    "('customer', ('c_custkey',))",
+    "('customer', ('c_nationkey',))",
+    "('nation', ('n_nationkey',))",
+    "('orders', ('o_orderkey',))",
+    "('part', ('p_brand',))",
+    "('partsupp', ('ps_partkey',))",
+    "('partsupp', ('ps_suppkey',))",
+    "('supplier', ('s_nationkey',))",
+    "('supplier', ('s_suppkey',))"
+   ],
+   "per_query_cost": {
+    "q1": 24044.41,
+    "q3": 27373.18,
+    "q4": 20642.58,
+    "q5": 20424.61,
+    "q6": 17943.24,
+    "q7": 17868.09,
+    "q8": 16708.37,
+    "q9": 18404.28,
+    "q10": 21739.56,
+    "q11": 1085.07,
+    "q12": 22043.4,
+    "q13": 8235.96,
+    "q14": 17004.24,
+    "q15": 16533.33,
+    "q16": 4508.97,
+    "q18": 114818.71,
+    "q19": 20397.53,
+    "q21": 49489.86,
+    "q22": 6244.75
+   },
+   "trace": [
+    {
+     "step": 1,
+     "config_size": 1,
+     "gain": 150.44000000000233,
+     "cost_after": 468236.95,
+     "size_bytes": 24576
+    },
+    {
+     "step": 2,
+     "config_size": 2,
+     "gain": 14805.919999999984,
+     "cost_after": 453431.03,
+     "size_bytes": 3940352
+    },
+    {
+     "step": 3,
+     "config_size": 3,
+     "gain": 4947.359999999986,
+     "cost_after": 448483.67000000004,
+     "size_bytes": 6029312
+    },
+    {
+     "step": 4,
+     "config_size": 4,
+     "gain": 829.210000000021,
+     "cost_after": 447654.46,
+     "size_bytes": 6414336
+    },
+    {
+     "step": 5,
+     "config_size": 5,
+     "gain": 682.7999999999884,
+     "cost_after": 446971.66000000003,
+     "size_bytes": 7118848
+    },
+    {
+     "step": 6,
+     "config_size": 6,
+     "gain": 23.80999999999767,
+     "cost_after": 446947.85000000003,
+     "size_bytes": 7143424
+    },
+    {
+     "step": 7,
+     "config_size": 7,
+     "gain": 225.85000000003492,
+     "cost_after": 446722.0,
+     "size_bytes": 7528448
+    },
+    {
+     "step": 8,
+     "config_size": 8,
+     "gain": 1211.820000000007,
+     "cost_after": 445510.18,
+     "size_bytes": 9617408
+    },
+    {
+     "step": 9,
+     "config_size": 9,
+     "gain": 0.03999999997904524,
+     "cost_after": 445510.14,
+     "size_bytes": 9625600
+    }
+   ]
+  },
+  {
+   "algorithm": "DB2Advis",
+   "width": 1,
+   "setting": "10MB",
+   "indexes": [
+    "('customer', ('c_acctbal',))",
+    "('customer', ('c_custkey',))",
+    "('customer', ('c_mktsegment',))",
+    "('customer', ('c_nationkey',))",
+    "('nation', ('n_name',))",
+    "('orders', ('o_orderkey',))",
+    "('part', ('p_brand',))",
+    "('part', ('p_container',))",
+    "('part', ('p_size',))",
+    "('part', ('p_type',))",
+    "('supplier', ('s_name',))",
+    "('supplier', ('s_nationkey',))",
+    "('supplier', ('s_suppkey',))"
+   ],
+   "per_query_cost": {
+    "q1": 24044.41,
+    "q3": 27304.71,
+    "q4": 20642.58,
+    "q5": 20424.61,
+    "q6": 17943.24,
+    "q7": 17868.09,
+    "q8": 16343.82,
+    "q9": 19670.01,
+    "q10": 21739.56,
+    "q11": 6032.43,
+    "q12": 22043.4,
+    "q13": 8235.96,
+    "q14": 17004.24,
+    "q15": 16533.33,
+    "q16": 4171.82,
+    "q18": 114818.71,
+    "q19": 20459.08,
+    "q21": 49489.86,
+    "q22": 6091.83
+   },
+   "trace": [
+    {
+     "step": 1,
+     "added": "('nation', ('n_name',))",
+     "replaced": [],
+     "benefit": 8515.461666666666,
+     "size_bytes": 8192
+    },
+    {
+     "step": 2,
+     "added": "('supplier', ('s_suppkey',))",
+     "replaced": [],
+     "benefit": 8096.9675,
+     "size_bytes": 32768
+    },
+    {
+     "step": 3,
+     "added": "('supplier', ('s_name',))",
+     "replaced": [],
+     "benefit": 12063.654999999999,
+     "size_bytes": 81920
+    },
+    {
+     "step": 4,
+     "added": "('supplier', ('s_nationkey',))",
+     "replaced": [],
+     "benefit": 2481.6150000000002,
+     "size_bytes": 106496
+    },
+    {
+     "step": 5,
+     "added": "('customer', ('c_nationkey',))",
+     "replaced": [],
+     "benefit": 4969.924166666666,
+     "size_bytes": 491520
+    },
+    {
+     "step": 6,
+     "added": "('part', ('p_size',))",
+     "replaced": [],
+     "benefit": 4013.617500000001,
+     "size_bytes": 1007616
+    },
+    {
+     "step": 7,
+     "added": "('customer', ('c_mktsegment',))",
+     "replaced": [],
+     "benefit": 3564.33,
+     "size_bytes": 1531904
+    },
+    {
+     "step": 8,
+     "added": "('customer', ('c_acctbal',))",
+     "replaced": [],
+     "benefit": 2399.125,
+     "size_bytes": 1957888
+    },
+    {
+     "step": 9,
+     "added": "('part', ('p_container',))",
+     "replaced": [],
+     "benefit": 3676.4675000000007,
+     "size_bytes": 2662400
+    },
+    {
+     "step": 10,
+     "added": "('part', ('p_brand',))",
+     "replaced": [],
+     "benefit": 3676.4675000000007,
+     "size_bytes": 3366912
+    },
+    {
+     "step": 11,
+     "added": "('orders', ('o_orderkey',))",
+     "replaced": [],
+     "benefit": 16120.71,
+     "size_bytes": 7282688
+    },
+    {
+     "step": 12,
+     "added": "('part', ('p_type',))",
+     "replaced": [],
+     "benefit": 2016.9775,
+     "size_bytes": 8249344
+    },
+    {
+     "step": 13,
+     "added": "('customer', ('c_custkey',))",
+     "replaced": [],
+     "benefit": 97.97000000000116,
+     "size_bytes": 8634368
+    }
+   ]
+  },
+  {
+   "algorithm": "Extend",
+   "width": 1,
+   "setting": "25MB",
+   "indexes": [
+    "('customer', ('c_nationkey',))",
+    "('lineitem', ('l_orderkey',))",
+    "('nation', ('n_nationkey',))",
+    "('orders', ('o_orderkey',))",
+    "('part', ('p_brand',))",
+    "('partsupp', ('ps_partkey',))",
+    "('partsupp', ('ps_suppkey',))",
+    "('supplier', ('s_nationkey',))",
+    "('supplier', ('s_suppkey',))"
+   ],
+   "per_query_cost": {
+    "q1": 24044.41,
+    "q3": 20312.99,
+    "q4": 16032.48,
+    "q5": 12371.66,
+    "q6": 17943.24,
+    "q7": 9417.88,
+    "q8": 13562.74,
+    "q9": 18404.28,
+    "q10": 21739.56,
+    "q11": 1085.07,
+    "q12": 22043.4,
+    "q13": 8333.93,
+    "q14": 17004.24,
+    "q15": 16533.33,
+    "q16": 4508.97,
+    "q18": 71875.18,
+    "q19": 20397.53,
+    "q21": 16845.54,
+    "q22": 6244.75
+   },
+   "trace": [
+    {
+     "step": 1,
+     "config_size": 1,
+     "gain": 114621.79000000004,
+     "cost_after": 353765.6,
+     "size_bytes": 15687680
+    },
+    {
+     "step": 2,
+     "config_size": 2,
+     "gain": 150.43999999994412,
+     "cost_after": 353615.16000000003,
+     "size_bytes": 15712256
+    },
+    {
+     "step": 3,
+     "config_size": 3,
+     "gain": 4947.360000000044,
+     "cost_after": 348667.8,
+     "size_bytes": 17801216
+    },
+    {
+     "step": 4,
+     "config_size": 4,
+     "gain": 7596.440000000002,
+     "cost_after": 341071.36,
+     "size_bytes": 21716992
+    },
+    {
+     "step": 5,
+     "config_size": 5,
+     "gain": 451.70999999996275,
+     "cost_after": 340619.65,
+     "size_bytes": 22102016
+    },
+    {
+     "step": 6,
+     "config_size": 6,
+     "gain": 682.8000000000466,
+     "cost_after": 339936.85,
+     "size_bytes": 22806528
+    },
+    {
+     "step": 7,
+     "config_size": 7,
+     "gain": 23.80999999999767,
+     "cost_after": 339913.04,
+     "size_bytes": 22831104
+    },
+    {
+     "step": 8,
+     "config_size": 8,
+     "gain": 1211.820000000007,
+     "cost_after": 338701.22,
+     "size_bytes": 24920064
+    },
+    {
+     "step": 9,
+     "config_size": 9,
+     "gain": 0.03999999997904524,
+     "cost_after": 338701.18,
+     "size_bytes": 24928256
+    }
+   ]
+  },
+  {
+   "algorithm": "DB2Advis",
+   "width": 1,
+   "setting": "25MB",
+   "indexes": [
+    "('customer', ('c_acctbal',))",
+    "('customer', ('c_custkey',))",
+    "('customer', ('c_mktsegment',))",
+    "('customer', ('c_nationkey',))",
+    "('lineitem', ('l_orderkey',))",
+    "('nation', ('n_name',))",
+    "('orders', ('o_orderkey',))",
+    "('part', ('p_brand',))",
+    "('part', ('p_container',))",
+    "('part', ('p_size',))",
+    "('part', ('p_type',))",
+    "('supplier', ('s_name',))",
+    "('supplier', ('s_nationkey',))",
+    "('supplier', ('s_suppkey',))"
+   ],
+   "per_query_cost": {
+    "q1": 24044.41,
+    "q3": 20244.52,
+    "q4": 16032.48,
+    "q5": 12371.66,
+    "q6": 17943.24,
+    "q7": 9417.88,
+    "q8": 13198.2,
+    "q9": 19670.01,
+    "q10": 21739.56,
+    "q11": 6032.43,
+    "q12": 22043.4,
+    "q13": 8235.96,
+    "q14": 17004.24,
+    "q15": 16533.33,
+    "q16": 4171.82,
+    "q18": 71875.18,
+    "q19": 20459.08,
+    "q21": 16845.54,
+    "q22": 6091.83
+   },
+   "trace": [
+    {
+     "step": 1,
+     "added": "('nation', ('n_name',))",
+     "replaced": [],
+     "benefit": 8515.461666666666,
+     "size_bytes": 8192
+    },
+    {
+     "step": 2,
+     "added": "('supplier', ('s_suppkey',))",
+     "replaced": [],
+     "benefit": 8096.9675,
+     "size_bytes": 32768
+    },
+    {
+     "step": 3,
+     "added": "('supplier', ('s_name',))",
+     "replaced": [],
+     "benefit": 12063.654999999999,
+     "size_bytes": 81920
+    },
+    {
+     "step": 4,
+     "added": "('supplier', ('s_nationkey',))",
+     "replaced": [],
+     "benefit": 2481.6150000000002,
+     "size_bytes": 106496
+    },
+    {
+     "step": 5,
+     "added": "('customer', ('c_nationkey',))",
+     "replaced": [],
+     "benefit": 4969.924166666666,
+     "size_bytes": 491520
+    },
+    {
+     "step": 6,
+     "added": "('part', ('p_size',))",
+     "replaced": [],
+     "benefit": 4013.617500000001,
+     "size_bytes": 1007616
+    },
+    {
+     "step": 7,
+     "added": "('customer', ('c_mktsegment',))",
+     "replaced": [],
+     "benefit": 3564.33,
+     "size_bytes": 1531904
+    },
+    {
+     "step": 8,
+     "added": "('customer', ('c_acctbal',))",
+     "replaced": [],
+     "benefit": 2399.125,
+     "size_bytes": 1957888
+    },
+    {
+     "step": 9,
+     "added": "('part', ('p_container',))",
+     "replaced": [],
+     "benefit": 3676.4675000000007,
+     "size_bytes": 2662400
+    },
+    {
+     "step": 10,
+     "added": "('part', ('p_brand',))",
+     "replaced": [],
+     "benefit": 3676.4675000000007,
+     "size_bytes": 3366912
+    },
+    {
+     "step": 11,
+     "added": "('lineitem', ('l_orderkey',))",
+     "replaced": [],
+     "benefit": 66419.44416666668,
+     "size_bytes": 19054592
+    },
+    {
+     "step": 12,
+     "added": "('orders', ('o_orderkey',))",
+     "replaced": [],
+     "benefit": 16120.71,
+     "size_bytes": 22970368
+    },
+    {
+     "step": 13,
+     "added": "('part', ('p_type',))",
+     "replaced": [],
+     "benefit": 2016.9775,
+     "size_bytes": 23937024
+    },
+    {
+     "step": 14,
+     "added": "('customer', ('c_custkey',))",
+     "replaced": [],
+     "benefit": 97.97000000000116,
+     "size_bytes": 24322048
+    }
+   ]
+  },
+  {
+   "algorithm": "Extend",
+   "width": 1,
+   "setting": "50MB",
+   "indexes": [
+    "('customer', ('c_acctbal',))",
+    "('customer', ('c_custkey',))",
+    "('customer', ('c_mktsegment',))",
+    "('customer', ('c_nationkey',))",
+    "('lineitem', ('l_orderkey',))",
+    "('lineitem', ('l_partkey',))",
+    "('orders', ('o_custkey',))",
+    "('orders', ('o_orderdate',))",
+    "('orders', ('o_orderkey',))",
+    "('part', ('p_brand',))",
+    "('part', ('p_container',))",
+    "('part', ('p_size',))",
+    "('part', ('p_type',))",
+    "('partsupp', ('ps_suppkey',))",
+    "('supplier', ('s_nationkey',))",
+    "('supplier', ('s_suppkey',))"
+   ],
+   "per_query_cost": {
+    "q1": 24044.41,
+    "q3": 20244.52,
+    "q4": 14886.57,
+    "q5": 11791.62,
+    "q6": 17943.24,
+    "q7": 8612.28,
+    "q8": 13198.2,
+    "q9": 7251.77,
+    "q10": 20594.91,
+    "q11": 1085.07,
+    "q12": 22043.4,
+    "q13": 8235.96,
+    "q14": 17004.24,
+    "q15": 16533.33,
+    "q16": 4171.82,
+    "q18": 71875.18,
+    "q19": 6374.46,
+    "q21": 16845.54,
+    "q22": 1446.5
+   },
+   "trace": [
+    {
+     "step": 1,
+     "config_size": 1,
+     "gain": 114621.79000000004,
+     "cost_after": 353765.6,
+     "size_bytes": 15687680
+    },
+    {
+     "step": 2,
+     "config_size": 2,
+     "gain": 150.43999999994412,
+     "cost_after": 353615.16000000003,
+     "size_bytes": 15712256
+    },
+    {
+     "step": 3,
+     "config_size": 3,
+     "gain": 4947.360000000044,
+     "cost_after": 348667.8,
+     "size_bytes": 17801216
+    },
+    {
+     "step": 4,
+     "config_size": 4,
+     "gain": 7596.440000000002,
+     "cost_after": 341071.36,
+     "size_bytes": 21716992
+    },
+    {
+     "step": 5,
+     "config_size": 5,
+     "gain": 26449.0,
+     "cost_after": 314622.36,
+     "size_bytes": 37404672
+    },
+    {
+     "step": 6,
+     "config_size": 6,
+     "gain": 5450.929999999993,
+     "cost_after": 309171.43,
+     "size_bytes": 41320448
+    },
+    {
+     "step": 7,
+     "config_size": 7,
+     "gain": 451.70999999996275,
+     "cost_after": 308719.72000000003,
+     "size_bytes": 41705472
+    },
+    {
+     "step": 8,
+     "config_size": 8,
+     "gain": 682.8000000000466,
+     "cost_after": 308036.92,
+     "size_bytes": 42409984
+    },
+    {
+     "step": 9,
+     "config_size": 9,
+     "gain": 23.80999999999767,
+     "cost_after": 308013.11,
+     "size_bytes": 42434560
+    },
+    {
+     "step": 10,
+     "config_size": 10,
+     "gain": 2870.5999999999767,
+     "cost_after": 305142.51,
+     "size_bytes": 46350336
+    },
+    {
+     "step": 11,
+     "config_size": 11,
+     "gain": 250.94000000000233,
+     "cost_after": 304891.57,
+     "size_bytes": 46866432
+    },
+    {
+     "step": 12,
+     "config_size": 12,
+     "gain": 364.53999999997905,
+     "cost_after": 304527.03,
+     "size_bytes": 47833088
+    },
+    {
+     "step": 13,
+     "config_size": 13,
+     "gain": 152.9200000000419,
+     "cost_after": 304374.11,
+     "size_bytes": 48259072
+    },
+    {
+     "step": 14,
+     "config_size": 14,
+     "gain": 97.96999999997206,
+     "cost_after": 304276.14,
+     "size_bytes": 48644096
+    },
+    {
+     "step": 15,
+     "config_size": 15,
+     "gain": 68.47000000003027,
+     "cost_after": 304207.67,
+     "size_bytes": 49168384
+    },
+    {
+     "step": 16,
+     "config_size": 16,
+     "gain": 24.649999999965075,
+     "cost_after": 304183.02,
+     "size_bytes": 49872896
+    }
+   ]
+  },
+  {
+   "algorithm": "DB2Advis",
+   "width": 1,
+   "setting": "50MB",
+   "indexes": [
+    "('customer', ('c_acctbal',))",
+    "('customer', ('c_custkey',))",
+    "('customer', ('c_mktsegment',))",
+    "('customer', ('c_nationkey',))",
+    "('lineitem', ('l_orderkey',))",
+    "('lineitem', ('l_suppkey',))",
+    "('nation', ('n_name',))",
+    "('orders', ('o_custkey',))",
+    "('orders', ('o_orderdate',))",
+    "('orders', ('o_orderkey',))",
+    "('part', ('p_brand',))",
+    "('part', ('p_container',))",
+    "('part', ('p_size',))",
+    "('part', ('p_type',))",
+    "('partsupp', ('ps_suppkey',))",
+    "('supplier', ('s_name',))",
+    "('supplier', ('s_nationkey',))",
+    "('supplier', ('s_suppkey',))"
+   ],
+   "per_query_cost": {
+    "q1": 24044.41,
+    "q3": 20244.52,
+    "q4": 14886.57,
+    "q5": 11791.62,
+    "q6": 17943.24,
+    "q7": 7764.6,
+    "q8": 13198.2,
+    "q9": 19670.01,
+    "q10": 20594.91,
+    "q11": 1085.07,
+    "q12": 22043.4,
+    "q13": 8235.96,
+    "q14": 17004.24,
+    "q15": 16533.33,
+    "q16": 4171.82,
+    "q18": 71875.18,
+    "q19": 20459.08,
+    "q21": 5155.98,
+    "q22": 1446.5
+   },
+   "trace": [
+    {
+     "step": 1,
+     "added": "('nation', ('n_name',))",
+     "replaced": [],
+     "benefit": 8515.461666666666,
+     "size_bytes": 8192
+    },
+    {
+     "step": 2,
+     "added": "('supplier', ('s_suppkey',))",
+     "replaced": [],
+     "benefit": 8096.9675,
+     "size_bytes": 32768
+    },
+    {
+     "step": 3,
+     "added": "('supplier', ('s_name',))",
+     "replaced": [],
+     "benefit": 12063.654999999999,
+     "size_bytes": 81920
+    },
+    {
+     "step": 4,
+     "added": "('supplier', ('s_nationkey',))",
+     "replaced": [],
+     "benefit": 2481.6150000000002,
+     "size_bytes": 106496
+    },
+    {
+     "step": 5,
+     "added": "('customer', ('c_nationkey',))",
+     "replaced": [],
+     "benefit": 4969.924166666666,
+     "size_bytes": 491520
+    },
+    {
+     "step": 6,
+     "added": "('part', ('p_size',))",
+     "replaced": [],
+     "benefit": 4013.617500000001,
+     "size_bytes": 1007616
+    },
+    {
+     "step": 7,
+     "added": "('customer', ('c_mktsegment',))",
+     "replaced": [],
+     "benefit": 3564.33,
+     "size_bytes": 1531904
+    },
+    {
+     "step": 8,
+     "added": "('customer', ('c_acctbal',))",
+     "replaced": [],
+     "benefit": 2399.125,
+     "size_bytes": 1957888
+    },
+    {
+     "step": 9,
+     "added": "('part', ('p_container',))",
+     "replaced": [],
+     "benefit": 3676.4675000000007,
+     "size_bytes": 2662400
+    },
+    {
+     "step": 10,
+     "added": "('part', ('p_brand',))",
+     "replaced": [],
+     "benefit": 3676.4675000000007,
+     "size_bytes": 3366912
+    },
+    {
+     "step": 11,
+     "added": "('lineitem', ('l_orderkey',))",
+     "replaced": [],
+     "benefit": 66419.44416666668,
+     "size_bytes": 19054592
+    },
+    {
+     "step": 12,
+     "added": "('orders', ('o_orderkey',))",
+     "replaced": [],
+     "benefit": 16120.71,
+     "size_bytes": 22970368
+    },
+    {
+     "step": 13,
+     "added": "('part', ('p_type',))",
+     "replaced": [],
+     "benefit": 2016.9775,
+     "size_bytes": 23937024
+    },
+    {
+     "step": 14,
+     "added": "('orders', ('o_orderdate',))",
+     "replaced": [],
+     "benefit": 6975.601666666669,
+     "size_bytes": 27852800
+    },
+    {
+     "step": 15,
+     "added": "('orders', ('o_custkey',))",
+     "replaced": [],
+     "benefit": 6857.531666666667,
+     "size_bytes": 31768576
+    },
+    {
+     "step": 16,
+     "added": "('partsupp', ('ps_suppkey',))",
+     "replaced": [],
+     "benefit": 2481.6150000000002,
+     "size_bytes": 33857536
+    },
+    {
+     "step": 17,
+     "added": "('lineitem', ('l_suppkey',))",
+     "replaced": [],
+     "benefit": 16522.061666666665,
+     "size_bytes": 49545216
+    },
+    {
+     "step": 18,
+     "added": "('customer', ('c_custkey',))",
+     "replaced": [],
+     "benefit": 97.97000000000116,
+     "size_bytes": 49930240
+    }
+   ]
+  },
+  {
+   "algorithm": "Extend",
+   "width": 1,
+   "setting": "75MB",
+   "indexes": [
+    "('customer', ('c_acctbal',))",
+    "('customer', ('c_nationkey',))",
+    "('lineitem', ('l_orderkey',))",
+    "('lineitem', ('l_partkey',))",
+    "('lineitem', ('l_shipdate',))",
+    "('lineitem', ('l_suppkey',))",
+    "('nation', ('n_nationkey',))",
+    "('orders', ('o_custkey',))",
+    "('orders', ('o_orderkey',))",
+    "('part', ('p_brand',))",
+    "('part', ('p_size',))",
+    "('partsupp', ('ps_suppkey',))",
+    "('supplier', ('s_nationkey',))",
+    "('supplier', ('s_suppkey',))"
+   ],
+   "per_query_cost": {
+    "q1": 24044.41,
+    "q3": 20312.99,
+    "q4": 16032.48,
+    "q5": 12371.66,
+    "q6": 15344.54,
+    "q7": 7769.89,
+    "q8": 13562.74,
+    "q9": 7251.77,
+    "q10": 21739.56,
+    "q11": 1085.07,
+    "q12": 22043.4,
+    "q13": 8333.93,
+    "q14": 11927.39,
+    "q15": 12513.06,
+    "q16": 4171.82,
+    "q18": 71875.18,
+    "q19": 6399.11,
+    "q21": 5105.03,
+    "q22": 1446.5
+   },
+   "trace": [
+    {
+     "step": 1,
+     "config_size": 1,
+     "gain": 114621.79000000004,
+     "cost_after": 353765.6,
+     "size_bytes": 15687680
+    },
+    {
+     "step": 2,
+     "config_size": 2,
+     "gain": 150.43999999994412,
+     "cost_after": 353615.16000000003,
+     "size_bytes": 15712256
+    },
+    {
+     "step": 3,
+     "config_size": 3,
+     "gain": 4947.360000000044,
+     "cost_after": 348667.8,
+     "size_bytes": 17801216
+    },
+    {
+     "step": 4,
+     "config_size": 4,
+     "gain": 7596.440000000002,
+     "cost_after": 341071.36,
+     "size_bytes": 21716992
+    },
+    {
+     "step": 5,
+     "config_size": 5,
+     "gain": 26449.0,
+     "cost_after": 314622.36,
+     "size_bytes": 37404672
+    },
+    {
+     "step": 6,
+     "config_size": 6,
+     "gain": 5450.929999999993,
+     "cost_after": 309171.43,
+     "size_bytes": 41320448
+    },
+    {
+     "step": 7,
+     "config_size": 7,
+     "gain": 451.70999999996275,
+     "cost_after": 308719.72000000003,
+     "size_bytes": 41705472
+    },
+    {
+     "step": 8,
+     "config_size": 8,
+     "gain": 682.8000000000466,
+     "cost_after": 308036.92,
+     "size_bytes": 42409984
+    },
+    {
+     "step": 9,
+     "config_size": 9,
+     "gain": 23.80999999999767,
+     "cost_after": 308013.11,
+     "size_bytes": 42434560
+    },
+    {
+     "step": 10,
+     "config_size": 10,
+     "gain": 12577.630000000005,
+     "cost_after": 295435.48,
+     "size_bytes": 58122240
+    },
+    {
+     "step": 11,
+     "config_size": 11,
+     "gain": 11695.820000000007,
+     "cost_after": 283739.66,
+     "size_bytes": 73809920
+    },
+    {
+     "step": 12,
+     "config_size": 12,
+     "gain": 5.269999999960419,
+     "cost_after": 283734.39,
+     "size_bytes": 73818112
+    },
+    {
+     "step": 13,
+     "config_size": 13,
+     "gain": 250.94000000000233,
+     "cost_after": 283483.45,
+     "size_bytes": 74334208
+    },
+    {
+     "step": 14,
+     "config_size": 14,
+     "gain": 152.9200000000419,
+     "cost_after": 283330.52999999997,
+     "size_bytes": 74760192
+    }
+   ]
+  },
+  {
+   "algorithm": "DB2Advis",
+   "width": 1,
+   "setting": "75MB",
+   "indexes": [
+    "('customer', ('c_acctbal',))",
+    "('customer', ('c_custkey',))",
+    "('customer', ('c_mktsegment',))",
+    "('customer', ('c_nationkey',))",
+    "('lineitem', ('l_orderkey',))",
+    "('lineitem', ('l_shipdate',))",
+    "('lineitem', ('l_suppkey',))",
+    "('nation', ('n_name',))",
+    "('orders', ('o_custkey',))",
+    "('orders', ('o_orderdate',))",
+    "('orders', ('o_orderkey',))",
+    "('part', ('p_brand',))",
+    "('part', ('p_container',))",
+    "('part', ('p_size',))",
+    "('part', ('p_type',))",
+    "('partsupp', ('ps_suppkey',))",
+    "('supplier', ('s_name',))",
+    "('supplier', ('s_nationkey',))",
+    "('supplier', ('s_suppkey',))"
+   ],
+   "per_query_cost": {
+    "q1": 24044.41,
+    "q3": 20244.52,
+    "q4": 14886.57,
+    "q5": 11791.62,
+    "q6": 15344.54,
+    "q7": 7764.6,
+    "q8": 13198.2,
+    "q9": 19670.01,
+    "q10": 20594.91,
+    "q11": 1085.07,
+    "q12": 22043.4,
+    "q13": 8235.96,
+    "q14": 11927.39,
+    "q15": 12513.06,
+    "q16": 4171.82,
+    "q18": 71875.18,
+    "q19": 20459.08,
+    "q21": 5155.98,
+    "q22": 1446.5
+   },
+   "trace": [
+    {
+     "step": 1,
+     "added": "('nation', ('n_name',))",
+     "replaced": [],
+     "benefit": 8515.461666666666,
+     "size_bytes": 8192
+    },
+    {
+     "step": 2,
+     "added": "('supplier', ('s_suppkey',))",
+     "replaced": [],
+     "benefit": 8096.9675,
+     "size_bytes": 32768
+    },
+    {
+     "step": 3,
+     "added": "('supplier', ('s_name',))",
+     "replaced": [],
+     "benefit": 12063.654999999999,
+     "size_bytes": 81920
+    },
+    {
+     "step": 4,
+     "added": "('supplier', ('s_nationkey',))",
+     "replaced": [],
+     "benefit": 2481.6150000000002,
+     "size_bytes": 106496
+    },
+    {
+     "step": 5,
+     "added": "('customer', ('c_nationkey',))",
+     "replaced": [],
+     "benefit": 4969.924166666666,
+     "size_bytes": 491520
+    },
+    {
+     "step": 6,
+     "added": "('part', ('p_size',))",
+     "replaced": [],
+     "benefit": 4013.617500000001,
+     "size_bytes": 1007616
+    },
+    {
+     "step": 7,
+     "added": "('customer', ('c_mktsegment',))",
+     "replaced": [],
+     "benefit": 3564.33,
+     "size_bytes": 1531904
+    },
+    {
+     "step": 8,
+     "added": "('customer', ('c_acctbal',))",
+     "replaced": [],
+     "benefit": 2399.125,
+     "size_bytes": 1957888
+    },
+    {
+     "step": 9,
+     "added": "('part', ('p_container',))",
+     "replaced": [],
+     "benefit": 3676.4675000000007,
+     "size_bytes": 2662400
+    },
+    {
+     "step": 10,
+     "added": "('part', ('p_brand',))",
+     "replaced": [],
+     "benefit": 3676.4675000000007,
+     "size_bytes": 3366912
+    },
+    {
+     "step": 11,
+     "added": "('lineitem', ('l_orderkey',))",
+     "replaced": [],
+     "benefit": 66419.44416666668,
+     "size_bytes": 19054592
+    },
+    {
+     "step": 12,
+     "added": "('orders', ('o_orderkey',))",
+     "replaced": [],
+     "benefit": 16120.71,
+     "size_bytes": 22970368
+    },
+    {
+     "step": 13,
+     "added": "('part', ('p_type',))",
+     "replaced": [],
+     "benefit": 2016.9775,
+     "size_bytes": 23937024
+    },
+    {
+     "step": 14,
+     "added": "('orders', ('o_orderdate',))",
+     "replaced": [],
+     "benefit": 6975.601666666669,
+     "size_bytes": 27852800
+    },
+    {
+     "step": 15,
+     "added": "('orders', ('o_custkey',))",
+     "replaced": [],
+     "benefit": 6857.531666666667,
+     "size_bytes": 31768576
+    },
+    {
+     "step": 16,
+     "added": "('partsupp', ('ps_suppkey',))",
+     "replaced": [],
+     "benefit": 2481.6150000000002,
+     "size_bytes": 33857536
+    },
+    {
+     "step": 17,
+     "added": "('lineitem', ('l_suppkey',))",
+     "replaced": [],
+     "benefit": 16522.061666666665,
+     "size_bytes": 49545216
+    },
+    {
+     "step": 18,
+     "added": "('lineitem', ('l_shipdate',))",
+     "replaced": [],
+     "benefit": 9698.485000000004,
+     "size_bytes": 65232896
+    },
+    {
+     "step": 19,
+     "added": "('customer', ('c_custkey',))",
+     "replaced": [],
+     "benefit": 97.97000000000116,
+     "size_bytes": 65617920
+    }
+   ]
+  },
+  {
+   "algorithm": "Extend",
+   "width": 1,
+   "setting": "100MB",
+   "indexes": [
+    "('customer', ('c_acctbal',))",
+    "('customer', ('c_custkey',))",
+    "('customer', ('c_mktsegment',))",
+    "('customer', ('c_nationkey',))",
+    "('lineitem', ('l_orderkey',))",
+    "('lineitem', ('l_partkey',))",
+    "('lineitem', ('l_receiptdate',))",
+    "('lineitem', ('l_shipdate',))",
+    "('lineitem', ('l_suppkey',))",
+    "('nation', ('n_nationkey',))",
+    "('orders', ('o_custkey',))",
+    "('orders', ('o_orderdate',))",
+    "('orders', ('o_orderkey',))",
+    "('part', ('p_brand',))",
+    "('part', ('p_container',))",
+    "('part', ('p_size',))",
+    "('part', ('p_type',))",
+    "('partsupp', ('ps_suppkey',))",
+    "('supplier', ('s_nationkey',))",
+    "('supplier', ('s_suppkey',))"
+   ],
+   "per_query_cost": {
+    "q1": 24044.41,
+    "q3": 20244.52,
+    "q4": 14886.57,
+    "q5": 11791.62,
+    "q6": 15344.54,
+    "q7": 7769.89,
+    "q8": 13198.2,
+    "q9": 7251.77,
+    "q10": 20594.91,
+    "q11": 1085.07,
+    "q12": 19444.58,
+    "q13": 8235.96,
+    "q14": 11927.39,
+    "q15": 12513.06,
+    "q16": 4171.82,
+    "q18": 71875.18,
+    "q19": 6374.46,
+    "q21": 5105.03,
+    "q22": 1446.5
+   },
+   "trace": [
+    {
+     "step": 1,
+     "config_size": 1,
+     "gain": 114621.79000000004,
+     "cost_after": 353765.6,
+     "size_bytes": 15687680
+    },
+    {
+     "step": 2,
+     "config_size": 2,
+     "gain": 150.43999999994412,
+     "cost_after": 353615.16000000003,
+     "size_bytes": 15712256
+    },
+    {
+     "step": 3,
+     "config_size": 3,
+     "gain": 4947.360000000044,
+     "cost_after": 348667.8,
+     "size_bytes": 17801216
+    },
+    {
+     "step": 4,
+     "config_size": 4,
+     "gain": 7596.440000000002,
+     "cost_after": 341071.36,
+     "size_bytes": 21716992
+    },
+    {
+     "step": 5,
+     "config_size": 5,
+     "gain": 26449.0,
+     "cost_after": 314622.36,
+     "size_bytes": 37404672
+    },
+    {
+     "step": 6,
+     "config_size": 6,
+     "gain": 5450.929999999993,
+     "cost_after": 309171.43,
+     "size_bytes": 41320448
+    },
+    {
+     "step": 7,
+     "config_size": 7,
+     "gain": 451.70999999996275,
+     "cost_after": 308719.72000000003,
+     "size_bytes": 41705472
+    },
+    {
+     "step": 8,
+     "config_size": 8,
+     "gain": 682.8000000000466,
+     "cost_after": 308036.92,
+     "size_bytes": 42409984
+    },
+    {
+     "step": 9,
+     "config_size": 9,
+     "gain": 23.80999999999767,
+     "cost_after": 308013.11,
+     "size_bytes": 42434560
+    },
+    {
+     "step": 10,
+     "config_size": 10,
+     "gain": 12577.630000000005,
+     "cost_after": 295435.48,
+     "size_bytes": 58122240
+    },
+    {
+     "step": 11,
+     "config_size": 11,
+     "gain": 11695.820000000007,
+     "cost_after": 283739.66,
+     "size_bytes": 73809920
+    },
+    {
+     "step": 12,
+     "config_size": 12,
+     "gain": 2870.5999999999767,
+     "cost_after": 280869.06,
+     "size_bytes": 77725696
+    },
+    {
+     "step": 13,
+     "config_size": 13,
+     "gain": 5.2700000000186265,
+     "cost_after": 280863.79,
+     "size_bytes": 77733888
+    },
+    {
+     "step": 14,
+     "config_size": 14,
+     "gain": 250.94000000000233,
+     "cost_after": 280612.85,
+     "size_bytes": 78249984
+    },
+    {
+     "step": 15,
+     "config_size": 15,
+     "gain": 364.53999999997905,
+     "cost_after": 280248.31,
+     "size_bytes": 79216640
+    },
+    {
+     "step": 16,
+     "config_size": 16,
+     "gain": 152.9199999999837,
+     "cost_after": 280095.39,
+     "size_bytes": 79642624
+    },
+    {
+     "step": 17,
+     "config_size": 17,
+     "gain": 97.97000000003027,
+     "cost_after": 279997.42,
+     "size_bytes": 80027648
+    },
+    {
+     "step": 18,
+     "config_size": 18,
+     "gain": 2598.820000000007,
+     "cost_after": 277398.6,
+     "size_bytes": 95715328
+    },
+    {
+     "step": 19,
+     "config_size": 19,
+     "gain": 68.46999999997206,
+     "cost_after": 277330.13,
+     "size_bytes": 96239616
+    },
+    {
+     "step": 20,
+     "config_size": 20,
+     "gain": 24.650000000023283,
+     "cost_after": 277305.48,
+     "size_bytes": 96944128
+    }
+   ]
+  },
+  {
+   "algorithm": "DB2Advis",
+   "width": 1,
+   "setting": "100MB",
+   "indexes": [
+    "('customer', ('c_acctbal',))",
+    "('customer', ('c_custkey',))",
+    "('customer', ('c_mktsegment',))",
+    "('customer', ('c_nationkey',))",
+    "('lineitem', ('l_orderkey',))",
+    "('lineitem', ('l_partkey',))",
+    "('lineitem', ('l_receiptdate',))",
+    "('lineitem', ('l_shipdate',))",
+    "('lineitem', ('l_suppkey',))",
+    "('nation', ('n_name',))",
+    "('orders', ('o_custkey',))",
+    "('orders', ('o_orderdate',))",
+    "('orders', ('o_orderkey',))",
+    "('part', ('p_brand',))",
+    "('part', ('p_container',))",
+    "('part', ('p_size',))",
+    "('part', ('p_type',))",
+    "('partsupp', ('ps_suppkey',))",
+    "('supplier', ('s_name',))",
+    "('supplier', ('s_nationkey',))",
+    "('supplier', ('s_suppkey',))"
+   ],
+   "per_query_cost": {
+    "q1": 24044.41,
+    "q3": 20244.52,
+    "q4": 14886.57,
+    "q5": 11791.62,
+    "q6": 15344.54,
+    "q7": 7764.6,
+    "q8": 13198.2,
+    "q9": 7307.65,
+    "q10": 20594.91,
+    "q11": 1085.07,
+    "q12": 19444.58,
+    "q13": 8235.96,
+    "q14": 11927.39,
+    "q15": 12513.06,
+    "q16": 4171.82,
+    "q18": 71875.18,
+    "q19": 6374.46,
+    "q21": 5155.98,
+    "q22": 1446.5
+   },
+   "trace": [
+    {
+     "step": 1,
+     "added": "('nation', ('n_name',))",
+     "replaced": [],
+     "benefit": 8515.461666666666,
+     "size_bytes": 8192
+    },
+    {
+     "step": 2,
+     "added": "('supplier', ('s_suppkey',))",
+     "replaced": [],
+     "benefit": 8096.9675,
+     "size_bytes": 32768
+    },
+    {
+     "step": 3,
+     "added": "('supplier', ('s_name',))",
+     "replaced": [],
+     "benefit": 12063.654999999999,
+     "size_bytes": 81920
+    },
+    {
+     "step": 4,
+     "added": "('supplier', ('s_nationkey',))",
+     "replaced": [],
+     "benefit": 2481.6150000000002,
+     "size_bytes": 106496
+    },
+    {
+     "step": 5,
+     "added": "('customer', ('c_nationkey',))",
+     "replaced": [],
+     "benefit": 4969.924166666666,
+     "size_bytes": 491520
+    },
+    {
+     "step": 6,
+     "added": "('part', ('p_size',))",
+     "replaced": [],
+     "benefit": 4013.617500000001,
+     "size_bytes": 1007616
+    },
+    {
+     "step": 7,
+     "added": "('customer', ('c_mktsegment',))",
+     "replaced": [],
+     "benefit": 3564.33,
+     "size_bytes": 1531904
+    },
+    {
+     "step": 8,
+     "added": "('customer', ('c_acctbal',))",
+     "replaced": [],
+     "benefit": 2399.125,
+     "size_bytes": 1957888
+    },
+    {
+     "step": 9,
+     "added": "('part', ('p_container',))",
+     "replaced": [],
+     "benefit": 3676.4675000000007,
+     "size_bytes": 2662400
+    },
+    {
+     "step": 10,
+     "added": "('part', ('p_brand',))",
+     "replaced": [],
+     "benefit": 3676.4675000000007,
+     "size_bytes": 3366912
+    },
+    {
+     "step": 11,
+     "added": "('lineitem', ('l_orderkey',))",
+     "replaced": [],
+     "benefit": 66419.44416666668,
+     "size_bytes": 19054592
+    },
+    {
+     "step": 12,
+     "added": "('orders', ('o_orderkey',))",
+     "replaced": [],
+     "benefit": 16120.71,
+     "size_bytes": 22970368
+    },
+    {
+     "step": 13,
+     "added": "('part', ('p_type',))",
+     "replaced": [],
+     "benefit": 2016.9775,
+     "size_bytes": 23937024
+    },
+    {
+     "step": 14,
+     "added": "('orders', ('o_orderdate',))",
+     "replaced": [],
+     "benefit": 6975.601666666669,
+     "size_bytes": 27852800
+    },
+    {
+     "step": 15,
+     "added": "('orders', ('o_custkey',))",
+     "replaced": [],
+     "benefit": 6857.531666666667,
+     "size_bytes": 31768576
+    },
+    {
+     "step": 16,
+     "added": "('partsupp', ('ps_suppkey',))",
+     "replaced": [],
+     "benefit": 2481.6150000000002,
+     "size_bytes": 33857536
+    },
+    {
+     "step": 17,
+     "added": "('lineitem', ('l_suppkey',))",
+     "replaced": [],
+     "benefit": 16522.061666666665,
+     "size_bytes": 49545216
+    },
+    {
+     "step": 18,
+     "added": "('lineitem', ('l_shipdate',))",
+     "replaced": [],
+     "benefit": 9698.485000000004,
+     "size_bytes": 65232896
+    },
+    {
+     "step": 19,
+     "added": "('lineitem', ('l_partkey',))",
+     "replaced": [],
+     "benefit": 7733.522500000001,
+     "size_bytes": 80920576
+    },
+    {
+     "step": 20,
+     "added": "('customer', ('c_custkey',))",
+     "replaced": [],
+     "benefit": 97.97000000000116,
+     "size_bytes": 81305600
+    },
+    {
+     "step": 21,
+     "added": "('lineitem', ('l_receiptdate',))",
+     "replaced": [],
+     "benefit": 2598.8199999999997,
+     "size_bytes": 96993280
+    }
+   ]
+  },
+  {
+   "algorithm": "Extend",
+   "width": 2,
+   "setting": "10MB",
+   "indexes": [
+    "('customer', ('c_custkey',))",
+    "('customer', ('c_nationkey', 'c_custkey'))",
+    "('nation', ('n_nationkey',))",
+    "('orders', ('o_orderkey',))",
+    "('part', ('p_brand', 'p_size'))",
+    "('part', ('p_size',))",
+    "('partsupp', ('ps_suppkey', 'ps_partkey'))",
+    "('supplier', ('s_nationkey',))",
+    "('supplier', ('s_suppkey',))"
+   ],
+   "per_query_cost": {
+    "q1": 24044.41,
+    "q3": 27373.18,
+    "q4": 20642.58,
+    "q5": 20184.62,
+    "q6": 17943.24,
+    "q7": 17505.51,
+    "q8": 16708.37,
+    "q9": 17658.94,
+    "q10": 21739.56,
+    "q11": 1134.03,
+    "q12": 22043.4,
+    "q13": 8235.96,
+    "q14": 17004.24,
+    "q15": 16533.33,
+    "q16": 4171.82,
+    "q18": 114818.71,
+    "q19": 20294.2,
+    "q21": 49489.86,
+    "q22": 6244.75
+   },
+   "trace": [
+    {
+     "step": 1,
+     "config_size": 1,
+     "gain": 150.44000000000233,
+     "cost_after": 468236.95,
+     "size_bytes": 24576
+    },
+    {
+     "step": 2,
+     "config_size": 2,
+     "gain": 14805.919999999984,
+     "cost_after": 453431.03,
+     "size_bytes": 3940352
+    },
+    {
+     "step": 3,
+     "config_size": 3,
+     "gain": 4947.359999999986,
+     "cost_after": 448483.67000000004,
+     "size_bytes": 6029312
+    },
+    {
+     "step": 4,
+     "config_size": 4,
+     "gain": 829.210000000021,
+     "cost_after": 447654.46,
+     "size_bytes": 6414336
+    },
+    {
+     "step": 5,
+     "config_size": 4,
+     "gain": 1908.2000000000116,
+     "cost_after": 445746.26,
+     "size_bytes": 7667712
+    },
+    {
+     "step": 6,
+     "config_size": 5,
+     "gain": 682.7999999999884,
+     "cost_after": 445063.46,
+     "size_bytes": 8372224
+    },
+    {
+     "step": 7,
+     "config_size": 6,
+     "gain": 23.80999999999767,
+     "cost_after": 445039.65,
+     "size_bytes": 8396800
+    },
+    {
+     "step": 8,
+     "config_size": 7,
+     "gain": 225.85000000003492,
+     "cost_after": 444813.8,
+     "size_bytes": 8781824
+    },
+    {
+     "step": 9,
+     "config_size": 7,
+     "gain": 602.5699999999488,
+     "cost_after": 444211.23000000004,
+     "size_bytes": 9019392
+    },
+    {
+     "step": 10,
+     "config_size": 8,
+     "gain": 250.94000000000233,
+     "cost_after": 443960.29000000004,
+     "size_bytes": 9535488
+    },
+    {
+     "step": 11,
+     "config_size": 8,
+     "gain": 189.54000000003725,
+     "cost_after": 443770.75,
+     "size_bytes": 9846784
+    },
+    {
+     "step": 12,
+     "config_size": 9,
+     "gain": 0.03999999997904524,
+     "cost_after": 443770.71,
+     "size_bytes": 9854976
+    }
+   ]
+  },
+  {
+   "algorithm": "DB2Advis",
+   "width": 2,
+   "setting": "10MB",
+   "indexes": [
+    "('customer', ('c_acctbal',))",
+    "('customer', ('c_custkey', 'c_name'))",
+    "('customer', ('c_mktsegment', 'c_custkey'))",
+    "('customer', ('c_nationkey', 'c_custkey'))",
+    "('nation', ('n_nationkey', 'n_name'))",
+    "('part', ('p_brand',))",
+    "('part', ('p_container', 'p_size'))",
+    "('part', ('p_partkey', 'p_name'))",
+    "('part', ('p_partkey', 'p_type'))",
+    "('part', ('p_size', 'p_partkey'))",
+    "('part', ('p_type', 'p_partkey'))",
+    "('supplier', ('s_nationkey', 's_suppkey'))",
+    "('supplier', ('s_suppkey',))"
+   ],
+   "per_query_cost": {
+    "q1": 24044.41,
+    "q3": 26959.16,
+    "q4": 20642.58,
+    "q5": 20184.62,
+    "q6": 17943.24,
+    "q7": 20625.62,
+    "q8": 20092.59,
+    "q9": 23471.29,
+    "q10": 21739.56,
+    "q11": 6032.43,
+    "q12": 22043.4,
+    "q13": 8333.93,
+    "q14": 16566.34,
+    "q15": 16533.33,
+    "q16": 4171.82,
+    "q18": 114743.32,
+    "q19": 20085.32,
+    "q21": 53402.66,
+    "q22": 6091.83
+   },
+   "trace": [
+    {
+     "step": 1,
+     "added": "('nation', ('n_nationkey', 'n_name'))",
+     "replaced": [],
+     "benefit": 3062.588333333333,
+     "size_bytes": 8192
+    },
+    {
+     "step": 2,
+     "added": "('supplier', ('s_nationkey', 's_suppkey'))",
+     "replaced": [],
+     "benefit": 12218.707,
+     "size_bytes": 49152
+    },
+    {
+     "step": 3,
+     "added": "('supplier', ('s_suppkey',))",
+     "replaced": [],
+     "benefit": 7165.091333333334,
+     "size_bytes": 73728
+    },
+    {
+     "step": 4,
+     "added": "('customer', ('c_custkey', 'c_name'))",
+     "replaced": [],
+     "benefit": 30070.735000000004,
+     "size_bytes": 991232
+    },
+    {
+     "step": 5,
+     "added": "('customer', ('c_nationkey', 'c_custkey'))",
+     "replaced": [],
+     "benefit": 10784.518,
+     "size_bytes": 1613824
+    },
+    {
+     "step": 6,
+     "added": "('part', ('p_brand',))",
+     "replaced": [],
+     "benefit": 6550.396666666667,
+     "size_bytes": 2318336
+    },
+    {
+     "step": 7,
+     "added": "('part', ('p_container', 'p_size'))",
+     "replaced": [],
+     "benefit": 6550.396666666667,
+     "size_bytes": 3334144
+    },
+    {
+     "step": 8,
+     "added": "('customer', ('c_acctbal',))",
+     "replaced": [],
+     "benefit": 2399.125,
+     "size_bytes": 3760128
+    },
+    {
+     "step": 9,
+     "added": "('customer', ('c_mktsegment', 'c_custkey'))",
+     "replaced": [],
+     "benefit": 3737.1049999999996,
+     "size_bytes": 4521984
+    },
+    {
+     "step": 10,
+     "added": "('part', ('p_partkey', 'p_type'))",
+     "replaced": [],
+     "benefit": 2487.1050000000005,
+     "size_bytes": 5799936
+    },
+    {
+     "step": 11,
+     "added": "('part', ('p_partkey', 'p_name'))",
+     "replaced": [],
+     "benefit": 3062.588333333333,
+     "size_bytes": 7389184
+    },
+    {
+     "step": 12,
+     "added": "('part', ('p_type', 'p_partkey'))",
+     "replaced": [],
+     "benefit": 2079.568,
+     "size_bytes": 8667136
+    },
+    {
+     "step": 13,
+     "added": "('part', ('p_size', 'p_partkey'))",
+     "replaced": [],
+     "benefit": 337.15000000000055,
+     "size_bytes": 9502720
+    }
+   ]
+  },
+  {
+   "algorithm": "Extend",
+   "width": 2,
+   "setting": "25MB",
+   "indexes": [
+    "('customer', ('c_nationkey', 'c_custkey'))",
+    "('lineitem', ('l_orderkey',))",
+    "('nation', ('n_nationkey',))",
+    "('orders', ('o_orderkey',))",
+    "('part', ('p_brand',))",
+    "('part', ('p_size',))",
+    "('partsupp', ('ps_suppkey', 'ps_partkey'))",
+    "('supplier', ('s_nationkey',))",
+    "('supplier', ('s_suppkey',))"
+   ],
+   "per_query_cost": {
+    "q1": 24044.41,
+    "q3": 20312.99,
+    "q4": 16032.48,
+    "q5": 12131.68,
+    "q6": 17943.24,
+    "q7": 8903.68,
+    "q8": 13322.76,
+    "q9": 17658.94,
+    "q10": 21739.56,
+    "q11": 1134.03,
+    "q12": 22043.4,
+    "q13": 8333.93,
+    "q14": 17004.24,
+    "q15": 16533.33,
+    "q16": 4171.82,
+    "q18": 71875.18,
+    "q19": 20483.74,
+    "q21": 16845.54,
+    "q22": 6244.75
+   },
+   "trace": [
+    {
+     "step": 1,
+     "config_size": 1,
+     "gain": 114621.79000000004,
+     "cost_after": 353765.6,
+     "size_bytes": 15687680
+    },
+    {
+     "step": 2,
+     "config_size": 2,
+     "gain": 150.43999999994412,
+     "cost_after": 353615.16000000003,
+     "size_bytes": 15712256
+    },
+    {
+     "step": 3,
+     "config_size": 3,
+     "gain": 4947.360000000044,
+     "cost_after": 348667.8,
+     "size_bytes": 17801216
+    },
+    {
+     "step": 4,
+     "config_size": 4,
+     "gain": 7596.440000000002,
+     "cost_after": 341071.36,
+     "size_bytes": 21716992
+    },
+    {
+     "step": 5,
+     "config_size": 4,
+     "gain": 1908.2000000000116,
+     "cost_after": 339163.16,
+     "size_bytes": 22970368
+    },
+    {
+     "step": 6,
+     "config_size": 5,
+     "gain": 451.70999999996275,
+     "cost_after": 338711.45,
+     "size_bytes": 23355392
+    },
+    {
+     "step": 7,
+     "config_size": 5,
+     "gain": 994.1600000000326,
+     "cost_after": 337717.29,
+     "size_bytes": 23592960
+    },
+    {
+     "step": 8,
+     "config_size": 6,
+     "gain": 682.7999999999884,
+     "cost_after": 337034.49,
+     "size_bytes": 24297472
+    },
+    {
+     "step": 9,
+     "config_size": 7,
+     "gain": 23.80999999999767,
+     "cost_after": 337010.68,
+     "size_bytes": 24322048
+    },
+    {
+     "step": 10,
+     "config_size": 8,
+     "gain": 250.94000000000233,
+     "cost_after": 336759.74,
+     "size_bytes": 24838144
+    },
+    {
+     "step": 11,
+     "config_size": 9,
+     "gain": 0.03999999997904524,
+     "cost_after": 336759.7,
+     "size_bytes": 24846336
+    }
+   ]
+  },
+  {
+   "algorithm": "DB2Advis",
+   "width": 2,
+   "setting": "25MB",
+   "indexes": [
+    "('customer', ('c_acctbal',))",
+    "('customer', ('c_custkey', 'c_name'))",
+    "('customer', ('c_mktsegment', 'c_custkey'))",
+    "('customer', ('c_nationkey', 'c_custkey'))",
+    "('nation', ('n_nationkey', 'n_name'))",
+    "('orders', ('o_orderdate',))",
+    "('orders', ('o_orderstatus', 'o_orderkey'))",
+    "('part', ('p_brand',))",
+    "('part', ('p_container', 'p_size'))",
+    "('part', ('p_partkey', 'p_name'))",
+    "('part', ('p_partkey', 'p_type'))",
+    "('part', ('p_size', 'p_partkey'))",
+    "('part', ('p_type', 'p_partkey'))",
+    "('partsupp', ('ps_partkey',))",
+    "('partsupp', ('ps_suppkey',))",
+    "('supplier', ('s_nationkey', 's_suppkey'))",
+    "('supplier', ('s_suppkey',))"
+   ],
+   "per_query_cost": {
+    "q1": 24044.41,
+    "q3": 26959.16,
+    "q4": 19496.67,
+    "q5": 19604.58,
+    "q6": 17943.24,
+    "q7": 20625.62,
+    "q8": 20092.59,
+    "q9": 22259.47,
+    "q10": 20594.91,
+    "q11": 1085.07,
+    "q12": 22043.4,
+    "q13": 8333.93,
+    "q14": 16566.34,
+    "q15": 16533.33,
+    "q16": 4171.82,
+    "q18": 114743.32,
+    "q19": 20085.32,
+    "q21": 49489.81,
+    "q22": 6091.83
+   },
+   "trace": [
+    {
+     "step": 1,
+     "added": "('nation', ('n_nationkey', 'n_name'))",
+     "replaced": [],
+     "benefit": 3062.588333333333,
+     "size_bytes": 8192
+    },
+    {
+     "step": 2,
+     "added": "('supplier', ('s_nationkey', 's_suppkey'))",
+     "replaced": [],
+     "benefit": 12218.707,
+     "size_bytes": 49152
+    },
+    {
+     "step": 3,
+     "added": "('supplier', ('s_suppkey',))",
+     "replaced": [],
+     "benefit": 7165.091333333334,
+     "size_bytes": 73728
+    },
+    {
+     "step": 4,
+     "added": "('customer', ('c_custkey', 'c_name'))",
+     "replaced": [],
+     "benefit": 30070.735000000004,
+     "size_bytes": 991232
+    },
+    {
+     "step": 5,
+     "added": "('customer', ('c_nationkey', 'c_custkey'))",
+     "replaced": [],
+     "benefit": 10784.518,
+     "size_bytes": 1613824
+    },
+    {
+     "step": 6,
+     "added": "('part', ('p_brand',))",
+     "replaced": [],
+     "benefit": 6550.396666666667,
+     "size_bytes": 2318336
+    },
+    {
+     "step": 7,
+     "added": "('part', ('p_container', 'p_size'))",
+     "replaced": [],
+     "benefit": 6550.396666666667,
+     "size_bytes": 3334144
+    },
+    {
+     "step": 8,
+     "added": "('customer', ('c_acctbal',))",
+     "replaced": [],
+     "benefit": 2399.125,
+     "size_bytes": 3760128
+    },
+    {
+     "step": 9,
+     "added": "('customer', ('c_mktsegment', 'c_custkey'))",
+     "replaced": [],
+     "benefit": 3737.1049999999996,
+     "size_bytes": 4521984
+    },
+    {
+     "step": 10,
+     "added": "('part', ('p_partkey', 'p_type'))",
+     "replaced": [],
+     "benefit": 2487.1050000000005,
+     "size_bytes": 5799936
+    },
+    {
+     "step": 11,
+     "added": "('part', ('p_partkey', 'p_name'))",
+     "replaced": [],
+     "benefit": 3062.588333333333,
+     "size_bytes": 7389184
+    },
+    {
+     "step": 12,
+     "added": "('orders', ('o_orderstatus', 'o_orderkey'))",
+     "replaced": [],
+     "benefit": 9737.092,
+     "size_bytes": 13262848
+    },
+    {
+     "step": 13,
+     "added": "('part', ('p_type', 'p_partkey'))",
+     "replaced": [],
+     "benefit": 2079.568,
+     "size_bytes": 14540800
+    },
+    {
+     "step": 14,
+     "added": "('partsupp', ('ps_partkey',))",
+     "replaced": [],
+     "benefit": 3062.588333333333,
+     "size_bytes": 16629760
+    },
+    {
+     "step": 15,
+     "added": "('partsupp', ('ps_suppkey',))",
+     "replaced": [],
+     "benefit": 2481.6150000000002,
+     "size_bytes": 18718720
+    },
+    {
+     "step": 16,
+     "added": "('orders', ('o_orderdate',))",
+     "replaced": [],
+     "benefit": 4022.6550000000025,
+     "size_bytes": 22634496
+    },
+    {
+     "step": 17,
+     "added": "('part', ('p_size', 'p_partkey'))",
+     "replaced": [],
+     "benefit": 337.15000000000055,
+     "size_bytes": 23470080
+    }
+   ]
+  },
+  {
+   "algorithm": "Extend",
+   "width": 2,
+   "setting": "50MB",
+   "indexes": [
+    "('customer', ('c_acctbal',))",
+    "('customer', ('c_custkey', 'c_mktsegment'))",
+    "('customer', ('c_nationkey', 'c_custkey'))",
+    "('lineitem', ('l_orderkey',))",
+    "('lineitem', ('l_partkey',))",
+    "('orders', ('o_custkey',))",
+    "('orders', ('o_orderdate',))",
+    "('orders', ('o_orderkey',))",
+    "('part', ('p_brand', 'p_size'))",
+    "('part', ('p_size',))",
+    "('part', ('p_type', 'p_partkey'))",
+    "('partsupp', ('ps_suppkey',))",
+    "('supplier', ('s_nationkey',))",
+    "('supplier', ('s_suppkey',))"
+   ],
+   "per_query_cost": {
+    "q1": 24044.41,
+    "q3": 20214.55,
+    "q4": 14886.57,
+    "q5": 10610.12,
+    "q6": 17943.24,
+    "q7": 6303.23,
+    "q8": 11130.31,
+    "q9": 7251.77,
+    "q10": 20594.91,
+    "q11": 1085.07,
+    "q12": 22043.4,
+    "q13": 8333.93,
+    "q14": 17004.24,
+    "q15": 16533.33,
+    "q16": 4171.82,
+    "q18": 71875.18,
+    "q19": 6209.57,
+    "q21": 16845.54,
+    "q22": 1446.5
+   },
+   "trace": [
+    {
+     "step": 1,
+     "config_size": 1,
+     "gain": 114621.79000000004,
+     "cost_after": 353765.6,
+     "size_bytes": 15687680
+    },
+    {
+     "step": 2,
+     "config_size": 2,
+     "gain": 150.43999999994412,
+     "cost_after": 353615.16000000003,
+     "size_bytes": 15712256
+    },
+    {
+     "step": 3,
+     "config_size": 3,
+     "gain": 4947.360000000044,
+     "cost_after": 348667.8,
+     "size_bytes": 17801216
+    },
+    {
+     "step": 4,
+     "config_size": 4,
+     "gain": 7596.440000000002,
+     "cost_after": 341071.36,
+     "size_bytes": 21716992
+    },
+    {
+     "step": 5,
+     "config_size": 5,
+     "gain": 26449.0,
+     "cost_after": 314622.36,
+     "size_bytes": 37404672
+    },
+    {
+     "step": 6,
+     "config_size": 6,
+     "gain": 5450.929999999993,
+     "cost_after": 309171.43,
+     "size_bytes": 41320448
+    },
+    {
+     "step": 7,
+     "config_size": 7,
+     "gain": 451.70999999996275,
+     "cost_after": 308719.72000000003,
+     "size_bytes": 41705472
+    },
+    {
+     "step": 8,
+     "config_size": 7,
+     "gain": 5855.630000000005,
+     "cost_after": 302864.09,
+     "size_bytes": 41943040
+    },
+    {
+     "step": 9,
+     "config_size": 8,
+     "gain": 682.8000000000466,
+     "cost_after": 302181.29,
+     "size_bytes": 42647552
+    },
+    {
+     "step": 10,
+     "config_size": 9,
+     "gain": 23.80999999999767,
+     "cost_after": 302157.48,
+     "size_bytes": 42672128
+    },
+    {
+     "step": 11,
+     "config_size": 10,
+     "gain": 2290.5599999999977,
+     "cost_after": 299866.92,
+     "size_bytes": 46587904
+    },
+    {
+     "step": 12,
+     "config_size": 11,
+     "gain": 250.94000000000233,
+     "cost_after": 299615.98,
+     "size_bytes": 47104000
+    },
+    {
+     "step": 13,
+     "config_size": 11,
+     "gain": 189.53999999997905,
+     "cost_after": 299426.44,
+     "size_bytes": 47415296
+    },
+    {
+     "step": 14,
+     "config_size": 12,
+     "gain": 364.53999999997905,
+     "cost_after": 299061.9,
+     "size_bytes": 48381952
+    },
+    {
+     "step": 15,
+     "config_size": 12,
+     "gain": 282.8500000000349,
+     "cost_after": 298779.05,
+     "size_bytes": 48693248
+    },
+    {
+     "step": 16,
+     "config_size": 13,
+     "gain": 152.9199999999837,
+     "cost_after": 298626.13,
+     "size_bytes": 49119232
+    },
+    {
+     "step": 17,
+     "config_size": 14,
+     "gain": 97.97000000003027,
+     "cost_after": 298528.16,
+     "size_bytes": 49504256
+    },
+    {
+     "step": 18,
+     "config_size": 14,
+     "gain": 0.4699999999720603,
+     "cost_after": 298527.69,
+     "size_bytes": 49881088
+    }
+   ]
+  },
+  {
+   "algorithm": "DB2Advis",
+   "width": 2,
+   "setting": "50MB",
+   "indexes": [
+    "('customer', ('c_acctbal',))",
+    "('customer', ('c_custkey', 'c_name'))",
+    "('customer', ('c_mktsegment', 'c_custkey'))",
+    "('customer', ('c_nationkey', 'c_custkey'))",
+    "('lineitem', ('l_orderkey', 'l_quantity'))",
+    "('nation', ('n_nationkey', 'n_name'))",
+    "('orders', ('o_orderdate',))",
+    "('orders', ('o_orderstatus', 'o_orderkey'))",
+    "('part', ('p_brand',))",
+    "('part', ('p_container', 'p_size'))",
+    "('part', ('p_partkey', 'p_name'))",
+    "('part', ('p_partkey', 'p_type'))",
+    "('part', ('p_size', 'p_partkey'))",
+    "('part', ('p_type', 'p_partkey'))",
+    "('partsupp', ('ps_partkey',))",
+    "('partsupp', ('ps_suppkey',))",
+    "('supplier', ('s_nationkey', 's_suppkey'))",
+    "('supplier', ('s_suppkey',))"
+   ],
+   "per_query_cost": {
+    "q1": 24044.41,
+    "q3": 26959.16,
+    "q4": 19496.67,
+    "q5": 19604.58,
+    "q6": 17943.24,
+    "q7": 20625.62,
+    "q8": 20092.59,
+    "q9": 22259.47,
+    "q10": 20594.91,
+    "q11": 1085.07,
+    "q12": 22043.4,
+    "q13": 8333.93,
+    "q14": 16566.34,
+    "q15": 16533.33,
+    "q16": 4171.82,
+    "q18": 54677.24,
+    "q19": 20085.32,
+    "q21": 49489.81,
+    "q22": 6091.83
+   },
+   "trace": [
+    {
+     "step": 1,
+     "added": "('nation', ('n_nationkey', 'n_name'))",
+     "replaced": [],
+     "benefit": 3062.588333333333,
+     "size_bytes": 8192
+    },
+    {
+     "step": 2,
+     "added": "('supplier', ('s_nationkey', 's_suppkey'))",
+     "replaced": [],
+     "benefit": 12218.707,
+     "size_bytes": 49152
+    },
+    {
+     "step": 3,
+     "added": "('supplier', ('s_suppkey',))",
+     "replaced": [],
+     "benefit": 7165.091333333334,
+     "size_bytes": 73728
+    },
+    {
+     "step": 4,
+     "added": "('customer', ('c_custkey', 'c_name'))",
+     "replaced": [],
+     "benefit": 30070.735000000004,
+     "size_bytes": 991232
+    },
+    {
+     "step": 5,
+     "added": "('customer', ('c_nationkey', 'c_custkey'))",
+     "replaced": [],
+     "benefit": 10784.518,
+     "size_bytes": 1613824
+    },
+    {
+     "step": 6,
+     "added": "('part', ('p_brand',))",
+     "replaced": [],
+     "benefit": 6550.396666666667,
+     "size_bytes": 2318336
+    },
+    {
+     "step": 7,
+     "added": "('part', ('p_container', 'p_size'))",
+     "replaced": [],
+     "benefit": 6550.396666666667,
+     "size_bytes": 3334144
+    },
+    {
+     "step": 8,
+     "added": "('customer', ('c_acctbal',))",
+     "replaced": [],
+     "benefit": 2399.125,
+     "size_bytes": 3760128
+    },
+    {
+     "step": 9,
+     "added": "('customer', ('c_mktsegment', 'c_custkey'))",
+     "replaced": [],
+     "benefit": 3737.1049999999996,
+     "size_bytes": 4521984
+    },
+    {
+     "step": 10,
+     "added": "('part', ('p_partkey', 'p_type'))",
+     "replaced": [],
+     "benefit": 2487.1050000000005,
+     "size_bytes": 5799936
+    },
+    {
+     "step": 11,
+     "added": "('part', ('p_partkey', 'p_name'))",
+     "replaced": [],
+     "benefit": 3062.588333333333,
+     "size_bytes": 7389184
+    },
+    {
+     "step": 12,
+     "added": "('orders', ('o_orderstatus', 'o_orderkey'))",
+     "replaced": [],
+     "benefit": 9737.092,
+     "size_bytes": 13262848
+    },
+    {
+     "step": 13,
+     "added": "('part', ('p_type', 'p_partkey'))",
+     "replaced": [],
+     "benefit": 2079.568,
+     "size_bytes": 14540800
+    },
+    {
+     "step": 14,
+     "added": "('partsupp', ('ps_partkey',))",
+     "replaced": [],
+     "benefit": 3062.588333333333,
+     "size_bytes": 16629760
+    },
+    {
+     "step": 15,
+     "added": "('lineitem', ('l_orderkey',))",
+     "replaced": [],
+     "benefit": 21905.61,
+     "size_bytes": 32317440
+    },
+    {
+     "step": 16,
+     "added": "('partsupp', ('ps_suppkey',))",
+     "replaced": [],
+     "benefit": 2481.6150000000002,
+     "size_bytes": 34406400
+    },
+    {
+     "step": 17,
+     "added": "('lineitem', ('l_orderkey', 'l_quantity'))",
+     "replaced": [
+      "('lineitem', ('l_orderkey',))"
+     ],
+     "benefit": 30070.735000000004,
+     "size_bytes": 44605440
+    },
+    {
+     "step": 18,
+     "added": "('orders', ('o_orderdate',))",
+     "replaced": [],
+     "benefit": 4022.6550000000025,
+     "size_bytes": 48521216
+    },
+    {
+     "step": 19,
+     "added": "('part', ('p_size', 'p_partkey'))",
+     "replaced": [],
+     "benefit": 337.15000000000055,
+     "size_bytes": 49356800
+    }
+   ]
+  },
+  {
+   "algorithm": "Extend",
+   "width": 2,
+   "setting": "75MB",
+   "indexes": [
+    "('customer', ('c_nationkey', 'c_custkey'))",
+    "('lineitem', ('l_orderkey',))",
+    "('lineitem', ('l_partkey',))",
+    "('lineitem', ('l_shipdate',))",
+    "('lineitem', ('l_suppkey',))",
+    "('orders', ('o_custkey',))",
+    "('orders', ('o_orderkey',))",
+    "('part', ('p_brand', 'p_size'))",
+    "('part', ('p_size',))",
+    "('partsupp', ('ps_suppkey',))",
+    "('supplier', ('s_nationkey',))",
+    "('supplier', ('s_suppkey',))"
+   ],
+   "per_query_cost": {
+    "q1": 24044.41,
+    "q3": 20312.99,
+    "q4": 16032.48,
+    "q5": 10610.12,
+    "q6": 15344.54,
+    "q7": 6303.23,
+    "q8": 11777.7,
+    "q9": 7251.77,
+    "q10": 21739.56,
+    "q11": 1085.07,
+    "q12": 22043.4,
+    "q13": 8333.93,
+    "q14": 11927.39,
+    "q15": 12513.06,
+    "q16": 4171.82,
+    "q18": 71875.18,
+    "q19": 6209.57,
+    "q21": 5105.03,
+    "q22": 1599.42
+   },
+   "trace": [
+    {
+     "step": 1,
+     "config_size": 1,
+     "gain": 114621.79000000004,
+     "cost_after": 353765.6,
+     "size_bytes": 15687680
+    },
+    {
+     "step": 2,
+     "config_size": 2,
+     "gain": 150.43999999994412,
+     "cost_after": 353615.16000000003,
+     "size_bytes": 15712256
+    },
+    {
+     "step": 3,
+     "config_size": 3,
+     "gain": 4947.360000000044,
+     "cost_after": 348667.8,
+     "size_bytes": 17801216
+    },
+    {
+     "step": 4,
+     "config_size": 4,
+     "gain": 7596.440000000002,
+     "cost_after": 341071.36,
+     "size_bytes": 21716992
+    },
+    {
+     "step": 5,
+     "config_size": 5,
+     "gain": 26449.0,
+     "cost_after": 314622.36,
+     "size_bytes": 37404672
+    },
+    {
+     "step": 6,
+     "config_size": 6,
+     "gain": 5450.929999999993,
+     "cost_after": 309171.43,
+     "size_bytes": 41320448
+    },
+    {
+     "step": 7,
+     "config_size": 7,
+     "gain": 451.70999999996275,
+     "cost_after": 308719.72000000003,
+     "size_bytes": 41705472
+    },
+    {
+     "step": 8,
+     "config_size": 7,
+     "gain": 5855.630000000005,
+     "cost_after": 302864.09,
+     "size_bytes": 41943040
+    },
+    {
+     "step": 9,
+     "config_size": 8,
+     "gain": 682.8000000000466,
+     "cost_after": 302181.29,
+     "size_bytes": 42647552
+    },
+    {
+     "step": 10,
+     "config_size": 9,
+     "gain": 23.80999999999767,
+     "cost_after": 302157.48,
+     "size_bytes": 42672128
+    },
+    {
+     "step": 11,
+     "config_size": 10,
+     "gain": 11740.509999999951,
+     "cost_after": 290416.97000000003,
+     "size_bytes": 58359808
+    },
+    {
+     "step": 12,
+     "config_size": 11,
+     "gain": 11695.820000000007,
+     "cost_after": 278721.15,
+     "size_bytes": 74047488
+    },
+    {
+     "step": 13,
+     "config_size": 12,
+     "gain": 250.94000000000233,
+     "cost_after": 278470.21,
+     "size_bytes": 74563584
+    },
+    {
+     "step": 14,
+     "config_size": 12,
+     "gain": 189.54000000003725,
+     "cost_after": 278280.67,
+     "size_bytes": 74874880
+    }
+   ]
+  },
+  {
+   "algorithm": "DB2Advis",
+   "width": 2,
+   "setting": "75MB",
+   "indexes": [
+    "('customer', ('c_acctbal',))",
+    "('customer', ('c_custkey', 'c_name'))",
+    "('customer', ('c_mktsegment', 'c_custkey'))",
+    "('customer', ('c_nationkey', 'c_custkey'))",
+    "('lineitem', ('l_orderkey', 'l_quantity'))",
+    "('nation', ('n_nationkey', 'n_name'))",
+    "('orders', ('o_custkey', 'o_orderdate'))",
+    "('orders', ('o_custkey', 'o_orderkey'))",
+    "('orders', ('o_orderdate',))",
+    "('orders', ('o_orderkey', 'o_orderdate'))",
+    "('orders', ('o_orderstatus', 'o_orderkey'))",
+    "('part', ('p_brand',))",
+    "('part', ('p_container', 'p_size'))",
+    "('part', ('p_partkey', 'p_name'))",
+    "('part', ('p_partkey', 'p_type'))",
+    "('part', ('p_size', 'p_partkey'))",
+    "('part', ('p_type', 'p_partkey'))",
+    "('partsupp', ('ps_partkey',))",
+    "('partsupp', ('ps_suppkey',))",
+    "('supplier', ('s_nationkey', 's_suppkey'))",
+    "('supplier', ('s_suppkey',))"
+   ],
+   "per_query_cost": {
+    "q1": 24044.41,
+    "q3": 26959.16,
+    "q4": 19496.67,
+    "q5": 18281.88,
+    "q6": 17943.24,
+    "q7": 17591.73,
+    "q8": 16178.28,
+    "q9": 18403.51,
+    "q10": 20594.91,
+    "q11": 1085.07,
+    "q12": 22043.4,
+    "q13": 8333.93,
+    "q14": 16566.34,
+    "q15": 16533.33,
+    "q16": 4171.82,
+    "q18": 54677.24,
+    "q19": 20085.32,
+    "q21": 49489.81,
+    "q22": 6091.83
+   },
+   "trace": [
+    {
+     "step": 1,
+     "added": "('nation', ('n_nationkey', 'n_name'))",
+     "replaced": [],
+     "benefit": 3062.588333333333,
+     "size_bytes": 8192
+    },
+    {
+     "step": 2,
+     "added": "('supplier', ('s_nationkey', 's_suppkey'))",
+     "replaced": [],
+     "benefit": 12218.707,
+     "size_bytes": 49152
+    },
+    {
+     "step": 3,
+     "added": "('supplier', ('s_suppkey',))",
+     "replaced": [],
+     "benefit": 7165.091333333334,
+     "size_bytes": 73728
+    },
+    {
+     "step": 4,
+     "added": "('customer', ('c_custkey', 'c_name'))",
+     "replaced": [],
+     "benefit": 30070.735000000004,
+     "size_bytes": 991232
+    },
+    {
+     "step": 5,
+     "added": "('customer', ('c_nationkey', 'c_custkey'))",
+     "replaced": [],
+     "benefit": 10784.518,
+     "size_bytes": 1613824
+    },
+    {
+     "step": 6,
+     "added": "('part', ('p_brand',))",
+     "replaced": [],
+     "benefit": 6550.396666666667,
+     "size_bytes": 2318336
+    },
+    {
+     "step": 7,
+     "added": "('part', ('p_container', 'p_size'))",
+     "replaced": [],
+     "benefit": 6550.396666666667,
+     "size_bytes": 3334144
+    },
+    {
+     "step": 8,
+     "added": "('customer', ('c_acctbal',))",
+     "replaced": [],
+     "benefit": 2399.125,
+     "size_bytes": 3760128
+    },
+    {
+     "step": 9,
+     "added": "('customer', ('c_mktsegment', 'c_custkey'))",
+     "replaced": [],
+     "benefit": 3737.1049999999996,
+     "size_bytes": 4521984
+    },
+    {
+     "step": 10,
+     "added": "('part', ('p_partkey', 'p_type'))",
+     "replaced": [],
+     "benefit": 2487.1050000000005,
+     "size_bytes": 5799936
+    },
+    {
+     "step": 11,
+     "added": "('part', ('p_partkey', 'p_name'))",
+     "replaced": [],
+     "benefit": 3062.588333333333,
+     "size_bytes": 7389184
+    },
+    {
+     "step": 12,
+     "added": "('orders', ('o_orderstatus', 'o_orderkey'))",
+     "replaced": [],
+     "benefit": 9737.092,
+     "size_bytes": 13262848
+    },
+    {
+     "step": 13,
+     "added": "('part', ('p_type', 'p_partkey'))",
+     "replaced": [],
+     "benefit": 2079.568,
+     "size_bytes": 14540800
+    },
+    {
+     "step": 14,
+     "added": "('partsupp', ('ps_partkey',))",
+     "replaced": [],
+     "benefit": 3062.588333333333,
+     "size_bytes": 16629760
+    },
+    {
+     "step": 15,
+     "added": "('lineitem', ('l_orderkey',))",
+     "replaced": [],
+     "benefit": 21905.61,
+     "size_bytes": 32317440
+    },
+    {
+     "step": 16,
+     "added": "('partsupp', ('ps_suppkey',))",
+     "replaced": [],
+     "benefit": 2481.6150000000002,
+     "size_bytes": 34406400
+    },
+    {
+     "step": 17,
+     "added": "('lineitem', ('l_orderkey', 'l_quantity'))",
+     "replaced": [
+      "('lineitem', ('l_orderkey',))"
+     ],
+     "benefit": 30070.735000000004,
+     "size_bytes": 44605440
+    },
+    {
+     "step": 18,
+     "added": "('orders', ('o_orderdate',))",
+     "replaced": [],
+     "benefit": 4022.6550000000025,
+     "size_bytes": 48521216
+    },
+    {
+     "step": 19,
+     "added": "('orders', ('o_custkey', 'o_orderdate'))",
+     "replaced": [],
+     "benefit": 5553.407999999999,
+     "size_bytes": 54788096
+    },
+    {
+     "step": 20,
+     "added": "('orders', ('o_custkey', 'o_orderkey'))",
+     "replaced": [],
+     "benefit": 5231.11,
+     "size_bytes": 61054976
+    },
+    {
+     "step": 21,
+     "added": "('orders', ('o_orderkey', 'o_orderdate'))",
+     "replaced": [],
+     "benefit": 3062.588333333333,
+     "size_bytes": 67321856
+    },
+    {
+     "step": 22,
+     "added": "('part', ('p_size', 'p_partkey'))",
+     "replaced": [],
+     "benefit": 337.15000000000055,
+     "size_bytes": 68157440
+    }
+   ]
+  },
+  {
+   "algorithm": "Extend",
+   "width": 2,
+   "setting": "100MB",
+   "indexes": [
+    "('customer', ('c_acctbal',))",
+    "('customer', ('c_custkey',))",
+    "('customer', ('c_mktsegment', 'c_custkey'))",
+    "('customer', ('c_nationkey', 'c_custkey'))",
+    "('lineitem', ('l_orderkey',))",
+    "('lineitem', ('l_partkey',))",
+    "('lineitem', ('l_receiptdate',))",
+    "('lineitem', ('l_shipdate',))",
+    "('lineitem', ('l_suppkey',))",
+    "('orders', ('o_custkey',))",
+    "('orders', ('o_orderdate',))",
+    "('orders', ('o_orderkey',))",
+    "('part', ('p_brand', 'p_size'))",
+    "('part', ('p_container',))",
+    "('part', ('p_size',))",
+    "('part', ('p_type', 'p_partkey'))",
+    "('partsupp', ('ps_suppkey',))",
+    "('supplier', ('s_nationkey',))",
+    "('supplier', ('s_suppkey',))"
+   ],
+   "per_query_cost": {
+    "q1": 24044.41,
+    "q3": 19898.97,
+    "q4": 14886.57,
+    "q5": 10610.12,
+    "q6": 15344.54,
+    "q7": 6303.23,
+    "q8": 11130.31,
+    "q9": 7251.77,
+    "q10": 20594.91,
+    "q11": 1085.07,
+    "q12": 19444.58,
+    "q13": 8235.96,
+    "q14": 11927.39,
+    "q15": 12513.06,
+    "q16": 4171.82,
+    "q18": 71875.18,
+    "q19": 6082.41,
+    "q21": 5105.03,
+    "q22": 1446.5
+   },
+   "trace": [
+    {
+     "step": 1,
+     "config_size": 1,
+     "gain": 114621.79000000004,
+     "cost_after": 353765.6,
+     "size_bytes": 15687680
+    },
+    {
+     "step": 2,
+     "config_size": 2,
+     "gain": 150.43999999994412,
+     "cost_after": 353615.16000000003,
+     "size_bytes": 15712256
+    },
+    {
+     "step": 3,
+     "config_size": 3,
+     "gain": 4947.360000000044,
+     "cost_after": 348667.8,
+     "size_bytes": 17801216
+    },
+    {
+     "step": 4,
+     "config_size": 4,
+     "gain": 7596.440000000002,
+     "cost_after": 341071.36,
+     "size_bytes": 21716992
+    },
+    {
+     "step": 5,
+     "config_size": 5,
+     "gain": 26449.0,
+     "cost_after": 314622.36,
+     "size_bytes": 37404672
+    },
+    {
+     "step": 6,
+     "config_size": 6,
+     "gain": 5450.929999999993,
+     "cost_after": 309171.43,
+     "size_bytes": 41320448
+    },
+    {
+     "step": 7,
+     "config_size": 7,
+     "gain": 451.70999999996275,
+     "cost_after": 308719.72000000003,
+     "size_bytes": 41705472
+    },
+    {
+     "step": 8,
+     "config_size": 7,
+     "gain": 5855.630000000005,
+     "cost_after": 302864.09,
+     "size_bytes": 41943040
+    },
+    {
+     "step": 9,
+     "config_size": 8,
+     "gain": 682.8000000000466,
+     "cost_after": 302181.29,
+     "size_bytes": 42647552
+    },
+    {
+     "step": 10,
+     "config_size": 9,
+     "gain": 23.80999999999767,
+     "cost_after": 302157.48,
+     "size_bytes": 42672128
+    },
+    {
+     "step": 11,
+     "config_size": 10,
+     "gain": 11740.509999999951,
+     "cost_after": 290416.97000000003,
+     "size_bytes": 58359808
+    },
+    {
+     "step": 12,
+     "config_size": 11,
+     "gain": 11695.820000000007,
+     "cost_after": 278721.15,
+     "size_bytes": 74047488
+    },
+    {
+     "step": 13,
+     "config_size": 12,
+     "gain": 2290.5599999999977,
+     "cost_after": 276430.59,
+     "size_bytes": 77963264
+    },
+    {
+     "step": 14,
+     "config_size": 13,
+     "gain": 250.94000000000233,
+     "cost_after": 276179.65,
+     "size_bytes": 78479360
+    },
+    {
+     "step": 15,
+     "config_size": 13,
+     "gain": 189.54000000003725,
+     "cost_after": 275990.11,
+     "size_bytes": 78790656
+    },
+    {
+     "step": 16,
+     "config_size": 14,
+     "gain": 364.53999999997905,
+     "cost_after": 275625.57,
+     "size_bytes": 79757312
+    },
+    {
+     "step": 17,
+     "config_size": 14,
+     "gain": 282.8500000000349,
+     "cost_after": 275342.72,
+     "size_bytes": 80068608
+    },
+    {
+     "step": 18,
+     "config_size": 15,
+     "gain": 152.9199999999837,
+     "cost_after": 275189.8,
+     "size_bytes": 80494592
+    },
+    {
+     "step": 19,
+     "config_size": 16,
+     "gain": 97.96999999997206,
+     "cost_after": 275091.83,
+     "size_bytes": 80879616
+    },
+    {
+     "step": 20,
+     "config_size": 17,
+     "gain": 127.1600000000326,
+     "cost_after": 274964.67,
+     "size_bytes": 81584128
+    },
+    {
+     "step": 21,
+     "config_size": 18,
+     "gain": 2598.820000000007,
+     "cost_after": 272365.85,
+     "size_bytes": 97271808
+    },
+    {
+     "step": 22,
+     "config_size": 19,
+     "gain": 68.46999999997206,
+     "cost_after": 272297.38,
+     "size_bytes": 97796096
+    },
+    {
+     "step": 23,
+     "config_size": 19,
+     "gain": 345.54999999998836,
+     "cost_after": 271951.83,
+     "size_bytes": 98033664
+    }
+   ]
+  },
+  {
+   "algorithm": "DB2Advis",
+   "width": 2,
+   "setting": "100MB",
+   "indexes": [
+    "('customer', ('c_acctbal',))",
+    "('customer', ('c_custkey', 'c_name'))",
+    "('customer', ('c_mktsegment', 'c_custkey'))",
+    "('customer', ('c_nationkey', 'c_custkey'))",
+    "('lineitem', ('l_orderkey', 'l_quantity'))",
+    "('lineitem', ('l_suppkey',))",
+    "('nation', ('n_nationkey', 'n_name'))",
+    "('orders', ('o_custkey', 'o_orderdate'))",
+    "('orders', ('o_custkey', 'o_orderkey'))",
+    "('orders', ('o_orderdate',))",
+    "('orders', ('o_orderkey', 'o_orderdate'))",
+    "('orders', ('o_orderkey', 'o_orderpriority'))",
+    "('orders', ('o_orderstatus', 'o_orderkey'))",
+    "('part', ('p_brand',))",
+    "('part', ('p_container', 'p_size'))",
+    "('part', ('p_partkey', 'p_name'))",
+    "('part', ('p_partkey', 'p_type'))",
+    "('part', ('p_size', 'p_partkey'))",
+    "('part', ('p_type', 'p_partkey'))",
+    "('partsupp', ('ps_partkey',))",
+    "('partsupp', ('ps_suppkey',))",
+    "('supplier', ('s_nationkey', 's_suppkey'))",
+    "('supplier', ('s_suppkey',))"
+   ],
+   "per_query_cost": {
+    "q1": 24044.41,
+    "q3": 26959.16,
+    "q4": 19496.67,
+    "q5": 18281.88,
+    "q6": 17943.24,
+    "q7": 6511.68,
+    "q8": 16178.28,
+    "q9": 18403.51,
+    "q10": 20594.91,
+    "q11": 1085.07,
+    "q12": 19895.9,
+    "q13": 8333.93,
+    "q14": 16566.34,
+    "q15": 16533.33,
+    "q16": 4171.82,
+    "q18": 54677.24,
+    "q19": 20085.32,
+    "q21": 40311.83,
+    "q22": 6091.83
+   },
+   "trace": [
+    {
+     "step": 1,
+     "added": "('nation', ('n_nationkey', 'n_name'))",
+     "replaced": [],
+     "benefit": 3062.588333333333,
+     "size_bytes": 8192
+    },
+    {
+     "step": 2,
+     "added": "('supplier', ('s_nationkey', 's_suppkey'))",
+     "replaced": [],
+     "benefit": 12218.707,
+     "size_bytes": 49152
+    },
+    {
+     "step": 3,
+     "added": "('supplier', ('s_suppkey',))",
+     "replaced": [],
+     "benefit": 7165.091333333334,
+     "size_bytes": 73728
+    },
+    {
+     "step": 4,
+     "added": "('customer', ('c_custkey', 'c_name'))",
+     "replaced": [],
+     "benefit": 30070.735000000004,
+     "size_bytes": 991232
+    },
+    {
+     "step": 5,
+     "added": "('customer', ('c_nationkey', 'c_custkey'))",
+     "replaced": [],
+     "benefit": 10784.518,
+     "size_bytes": 1613824
+    },
+    {
+     "step": 6,
+     "added": "('part', ('p_brand',))",
+     "replaced": [],
+     "benefit": 6550.396666666667,
+     "size_bytes": 2318336
+    },
+    {
+     "step": 7,
+     "added": "('part', ('p_container', 'p_size'))",
+     "replaced": [],
+     "benefit": 6550.396666666667,
+     "size_bytes": 3334144
+    },
+    {
+     "step": 8,
+     "added": "('customer', ('c_acctbal',))",
+     "replaced": [],
+     "benefit": 2399.125,
+     "size_bytes": 3760128
+    },
+    {
+     "step": 9,
+     "added": "('customer', ('c_mktsegment', 'c_custkey'))",
+     "replaced": [],
+     "benefit": 3737.1049999999996,
+     "size_bytes": 4521984
+    },
+    {
+     "step": 10,
+     "added": "('part', ('p_partkey', 'p_type'))",
+     "replaced": [],
+     "benefit": 2487.1050000000005,
+     "size_bytes": 5799936
+    },
+    {
+     "step": 11,
+     "added": "('part', ('p_partkey', 'p_name'))",
+     "replaced": [],
+     "benefit": 3062.588333333333,
+     "size_bytes": 7389184
+    },
+    {
+     "step": 12,
+     "added": "('orders', ('o_orderstatus', 'o_orderkey'))",
+     "replaced": [],
+     "benefit": 9737.092,
+     "size_bytes": 13262848
+    },
+    {
+     "step": 13,
+     "added": "('part', ('p_type', 'p_partkey'))",
+     "replaced": [],
+     "benefit": 2079.568,
+     "size_bytes": 14540800
+    },
+    {
+     "step": 14,
+     "added": "('partsupp', ('ps_partkey',))",
+     "replaced": [],
+     "benefit": 3062.588333333333,
+     "size_bytes": 16629760
+    },
+    {
+     "step": 15,
+     "added": "('lineitem', ('l_orderkey',))",
+     "replaced": [],
+     "benefit": 21905.61,
+     "size_bytes": 32317440
+    },
+    {
+     "step": 16,
+     "added": "('partsupp', ('ps_suppkey',))",
+     "replaced": [],
+     "benefit": 2481.6150000000002,
+     "size_bytes": 34406400
+    },
+    {
+     "step": 17,
+     "added": "('lineitem', ('l_orderkey', 'l_quantity'))",
+     "replaced": [
+      "('lineitem', ('l_orderkey',))"
+     ],
+     "benefit": 30070.735000000004,
+     "size_bytes": 44605440
+    },
+    {
+     "step": 18,
+     "added": "('orders', ('o_orderdate',))",
+     "replaced": [],
+     "benefit": 4022.6550000000025,
+     "size_bytes": 48521216
+    },
+    {
+     "step": 19,
+     "added": "('orders', ('o_custkey', 'o_orderdate'))",
+     "replaced": [],
+     "benefit": 5553.407999999999,
+     "size_bytes": 54788096
+    },
+    {
+     "step": 20,
+     "added": "('orders', ('o_custkey', 'o_orderkey'))",
+     "replaced": [],
+     "benefit": 5231.11,
+     "size_bytes": 61054976
+    },
+    {
+     "step": 21,
+     "added": "('lineitem', ('l_suppkey',))",
+     "replaced": [],
+     "benefit": 9737.092,
+     "size_bytes": 76742656
+    },
+    {
+     "step": 22,
+     "added": "('orders', ('o_orderkey', 'o_orderdate'))",
+     "replaced": [],
+     "benefit": 3062.588333333333,
+     "size_bytes": 83009536
+    },
+    {
+     "step": 23,
+     "added": "('part', ('p_size', 'p_partkey'))",
+     "replaced": [],
+     "benefit": 337.15000000000055,
+     "size_bytes": 83845120
+    },
+    {
+     "step": 24,
+     "added": "('orders', ('o_orderkey', 'o_orderpriority'))",
+     "replaced": [],
+     "benefit": 3264.840000000001,
+     "size_bytes": 92463104
+    }
+   ]
+  }
+ ]
+}
