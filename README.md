@@ -149,4 +149,4 @@ python demo.py
 
 ## Authors
 
-Mughees (24K-2003), Shayan (24K-2050). Database Systems project.
+Mughees
